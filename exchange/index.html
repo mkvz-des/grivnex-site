@@ -718,7 +718,7 @@ html,body{transition:background-color .7s ease}html:has(body.trust-page),body.tr
 /* ---- Exchange version: calculator, directions, request line ---- */
 .art .tm{font-family:"JetBrains Mono",ui-monospace,monospace}
 .ic-t{font-style:normal;font-weight:600;color:#fff}
-.ic[style*="#26A17B"]{background:linear-gradient(155deg,#3DBE97,#168463)}.ic[style*="#F7931A"]{background:linear-gradient(155deg,#FFAE42,#EC7A0C)}.ic[style*="#627EEA"]{background:linear-gradient(155deg,#8DA2F8,#4A62D3)}.ic[style*="#2775CA"]{background:linear-gradient(155deg,#4A9AE8,#1B5DB0)}.ic[style*="#111417"]{background:linear-gradient(155deg,#9A5CF5,#1FB58C)}.ic[style*="#EB0029"]{background:linear-gradient(155deg,#FF4D5E,#CF0A27)}.ic[style*="#F0B90B"]{background:linear-gradient(155deg,#FBD04A,#DE9F00)}.ic[style*="#1D6FE0"]{background:linear-gradient(155deg,#3C8DF0,#0B55B5);color:#FFDD3C}.ic[style*="#3C7A57"]{background:linear-gradient(155deg,#5DB87C,#2B7547)}.ic[style*="#2B4C9B"]{background:linear-gradient(155deg,#4A5FCB,#1A2A86)}
+.ic[style*="#26A17B"]{background:linear-gradient(155deg,#3DBE97,#168463)}.ic[style*="#F7931A"]{background:linear-gradient(155deg,#FFAE42,#EC7A0C)}.ic[style*="#627EEA"]{background:linear-gradient(155deg,#8DA2F8,#4A62D3)}.ic[style*="#2775CA"]{background:linear-gradient(155deg,#4A9AE8,#1B5DB0)}.ic[style*="#111417"]{background:linear-gradient(155deg,#9A5CF5,#1FB58C)}.ic[style*="#EB0029"]{background:linear-gradient(155deg,#FF4D5E,#CF0A27)}.ic[style*="#F0B90B"]{background:linear-gradient(155deg,#FBD04A,#DE9F00)}.ic[style*="#1D6FE0"]{background:linear-gradient(155deg,#3C8DF0,#0B55B5)}.ic[style*="#3C7A57"]{background:linear-gradient(155deg,#5DB87C,#2B7547)}.ic[style*="#2B4C9B"]{background:linear-gradient(155deg,#4A5FCB,#1A2A86)}
 .xc{position:relative;z-index:3;width:clamp(360px,31vw,540px);margin-top:clamp(18px,2.6vh,30px);padding:clamp(8px,.62vw,11px);border-radius:clamp(24px,2vw,34px);background:rgba(244,246,245,.055);box-shadow:inset 0 0 0 1px rgba(244,246,245,.08);-webkit-backdrop-filter:blur(18px);backdrop-filter:blur(18px);font-size:clamp(14px,1.05vw,18px);opacity:0}
 body.go .copy .xc{animation:zin 1.1s cubic-bezier(.16,.8,.2,1) .4s both}
 .xc-r{position:relative;display:grid;grid-template-columns:minmax(0,1fr) auto;align-items:center;column-gap:12px;padding:.72em .8em .78em 1.1em;border-radius:clamp(17px,1.45vw,24px);background:rgba(15,15,15,.55);transition:background .2s}
@@ -795,10 +795,9 @@ body.go .copy .xc{animation:zin 1.1s cubic-bezier(.16,.8,.2,1) .4s both}
 .ox button,.ox input{font:inherit;color:inherit}
 .ox-main,.ox-s{border-radius:34px;background:#171C1A;box-shadow:inset 0 0 0 1px rgba(244,246,245,.06)}
 .ox-main{padding:26px 32px 32px}
-.ox-h{display:flex;align-items:center;justify-content:space-between;margin-right:-8px}
-.ox-h h2{margin:0;font-size:28px;font-weight:500;letter-spacing:-.025em;line-height:1.2}
-.ox-x{display:grid;place-items:center;width:44px;height:44px;padding:0;border:0;border-radius:14px;background:rgba(244,246,245,.07);cursor:pointer}
-.ox-x:hover{background:rgba(244,246,245,.14)}
+.ox h2{margin:0;font-size:28px;font-weight:500;letter-spacing:-.025em;line-height:1.2}
+.ox-x{position:absolute;z-index:2;right:12px;top:14px;display:grid;place-items:center;width:44px;height:44px;padding:0;border:0;border-radius:14px;background:none;color:#8C9691;cursor:pointer;transition:color .2s}
+.ox-x:hover{color:#fff}.ox h2:focus{outline:0}
 .ox-p{position:relative;display:grid;grid-template-columns:repeat(4,1fr);margin:14px 0 22px;padding:0;list-style:none}
 .ox-p::before,.ox-p::after{content:"";position:absolute;left:0;top:0;height:5px;border-radius:5px}.ox-p::before{width:100%;background:rgba(244,246,245,.1)}.ox-p::after{width:calc(var(--st,1)*25%);background:linear-gradient(90deg,var(--brand),var(--brand-hi));transition:width .6s cubic-bezier(.2,.8,.2,1)}
 .ox-p li{position:relative}.ox-p li+li::before{content:"";position:absolute;z-index:1;left:-1px;top:0;width:2px;height:5px;background:#171C1A}
@@ -809,42 +808,58 @@ body.go .copy .xc{animation:zin 1.1s cubic-bezier(.16,.8,.2,1) .4s both}
 .ox h3{margin:0 0 6px;font-size:22px;font-weight:500;letter-spacing:-.02em;line-height:1.25}
 .ox .ld{margin:0 0 20px;color:#A9B3AE}
 .ox-f{margin:0 0 18px;padding:0;border:0;min-width:0}
-.ox-f>label,.ox-f>legend{display:block;margin-bottom:8px;padding:0;font-size:14px;color:#A9B3AE}
-.ox-in{position:relative}
-.ox-f input{width:100%;height:52px;padding:0 16px;border:1px solid rgba(244,246,245,.14);border-radius:16px;outline:0;background:rgba(15,15,15,.5);font-variant-numeric:tabular-nums}
-.ox-in input{padding-right:112px}
-.ox-in button{position:absolute;right:4px;top:4px;height:44px;padding:0 14px;border:0;border-radius:12px;background:rgba(244,246,245,.08);font-size:14px;cursor:pointer}.ox-in button:hover{background:rgba(244,246,245,.15)}
-.ox-in>span{position:absolute;right:18px;top:0;line-height:52px;font-size:14px;color:#A9B3AE;pointer-events:none}
-.ox-f input::placeholder{color:#7F8A85}.ox-f input:focus{border-color:var(--brand)}
-.ox-f.bad input{border-color:#FF6B72}
-.ox-e{display:none;margin:6px 0 0;font-size:14px;color:#FF8B90}.ox-f.bad .ox-e{display:block}
+.ox-f>legend{display:block;margin-bottom:8px;padding:0;font-size:14px;color:#A9B3AE}
+/* fields look like the calculator's rows: a plate with the label inside, no outline */
+.ox-in{position:relative;display:block;width:100%;min-height:68px;padding:11px 18px;border:0;border-radius:20px;background:rgba(8,10,9,.5);text-align:left;transition:background .25s}
+.ox-in label,.ox-in>small{display:block;font-size:13px;line-height:1.35;color:#A9B3AE}
+.ox-in input{display:block;width:100%;height:27px;padding:0;border:0;outline:0;background:none;font-size:18px;font-weight:500;letter-spacing:-.01em;font-variant-numeric:tabular-nums;caret-color:var(--brand-hi)}
+.ox-in input::placeholder{font-weight:400;color:#7F8A85}
+.ox-in.r input{width:calc(100% - 100px)}
+.ox-in:hover{background:rgba(8,10,9,.72)}.ox-in:focus-within,.ox-in[aria-expanded=true]{background:rgba(244,246,245,.1)}
+.ox-in>button{position:absolute;right:12px;top:12px;height:44px;padding:0 15px;border:0;border-radius:13px;background:rgba(244,246,245,.09);font-size:14px;cursor:pointer}.ox-in>button:hover{background:rgba(244,246,245,.16)}
+.ox-in>span[data-br]{position:absolute;right:18px;top:0;line-height:68px;font-size:14px;color:#A9B3AE;pointer-events:none}
+.ox-f.bad .ox-in{background:rgba(255,92,100,.13)}
+.ox-e{display:none;margin:7px 0 0 18px;font-size:14px;color:#FF8B90}.ox-f.bad .ox-e{display:block}
+.ox-2{display:grid;grid-template-columns:1fr 1fr;gap:10px}.ox-2.n{grid-template-columns:200px 1fr;align-items:start}.ox-2 .ox-f{margin:0}
+.ox-d{position:relative}.ox-d>.ox-in b{display:flex;align-items:center;gap:9px;height:27px;font-size:18px;font-weight:500;letter-spacing:-.01em;white-space:nowrap}.ox-d>.ox-in .ic{font-size:11.5px}
+.ox-d>button{cursor:pointer}.ox-d>button::after{content:"";position:absolute;right:22px;top:50%;width:8px;height:8px;margin-top:-7px;border:solid #A9B3AE;border-width:0 1.7px 1.7px 0;transform:rotate(45deg);transition:transform .25s,margin .25s}.ox-d>button[aria-expanded=true]::after{transform:rotate(225deg);margin-top:-2px}
+.ox-m .ox-dl{position:absolute;z-index:6;left:0;top:calc(100% + 6px);width:100%;min-width:220px;overflow:hidden;padding:6px;border-radius:20px;background:#262D2A;box-shadow:0 18px 50px rgba(0,0,0,.55),inset 0 0 0 1px rgba(244,246,245,.07)}.ox-dl[hidden]{display:none}
+.ox-dl>div{display:grid;gap:4px;max-height:236px;overflow:auto;overscroll-behavior:contain;border-radius:14px}
+.ox-dl>div::-webkit-scrollbar{width:9px}.ox-dl>div::-webkit-scrollbar-track{background:transparent}.ox-dl>div::-webkit-scrollbar-thumb{border-radius:9px;background:#3D4541}
+.ox-dl button{display:flex;align-items:center;gap:11px;width:100%;min-height:44px;padding:0 14px 0 9px;border:0;border-radius:14px;background:none;font-size:15px;text-align:left;cursor:pointer}.ox-dl button.tx{padding-left:14px}
+.ox-dl button:hover,.ox-dl button:focus-visible,.ox-dl [aria-selected=true]{background:rgba(244,246,245,.09);outline:0}.ox-dl .ic{font-size:14px}.ox-dl small{margin-left:auto;font-size:13px;color:#A9B3AE}
 /* choices: one recessed track, the chosen option is a raised plate */
-.ox-c,.ox-w2{display:flex;gap:4px;padding:4px;border-radius:18px;background:rgba(8,10,9,.5);box-shadow:inset 0 0 0 1px rgba(244,246,245,.05)}
+.ox-c{display:flex;gap:4px;padding:4px;border-radius:18px;background:rgba(8,10,9,.5);box-shadow:inset 0 0 0 1px rgba(244,246,245,.05)}
 .ox-c{width:fit-content;max-width:100%;flex-wrap:wrap}
-.ox-c button,.ox-w2 button{display:inline-flex;align-items:center;gap:9px;min-height:44px;padding:0 16px 0 8px;border:0;border-radius:14px;background:none;color:#A9B3AE;font-size:15px;cursor:pointer;transition:background .25s,color .25s,box-shadow .25s}
+.ox-c button{display:inline-flex;align-items:center;gap:9px;min-height:44px;padding:0 16px 0 8px;border:0;border-radius:14px;background:none;color:#A9B3AE;font-size:15px;cursor:pointer;transition:background .25s,color .25s,box-shadow .25s}
 .ox-c button.tx{padding:0 18px}
 .ox-c .ic{opacity:.6;transition:opacity .25s}
-.ox-c button:hover,.ox-w2 button:hover{color:#F4F6F5}.ox-c button:hover .ic{opacity:1}
-.ox-c button[aria-pressed=true],.ox-w2 button[aria-pressed=true]{background:linear-gradient(180deg,#3B4440,#2D3532);color:#fff;font-weight:500;box-shadow:inset 0 1px 0 rgba(255,255,255,.12),0 4px 12px rgba(0,0,0,.35)}.ox-c [aria-pressed=true] .ic{opacity:1}
-.ox-w2 button{flex:1;justify-content:center;min-height:52px;padding:0 12px;font-size:16px}
-.ox-w2 svg{flex:none;width:22px;height:22px}
+.ox-c button:hover{color:#F4F6F5}.ox-c button:hover .ic{opacity:1}
+.ox-c button[aria-pressed=true]{background:linear-gradient(180deg,#3B4440,#2D3532);color:#fff;font-weight:500;box-shadow:inset 0 1px 0 rgba(255,255,255,.12),0 4px 12px rgba(0,0,0,.35)}.ox-c [aria-pressed=true] .ic{opacity:1}
+.ox-w2{display:grid;grid-auto-flow:column;grid-auto-columns:1fr;gap:10px}
+.ox-w2 button{display:flex;align-items:center;gap:13px;min-height:72px;padding:12px 14px 12px 16px;border:0;border-radius:20px;background:rgba(244,246,245,.045);text-align:left;cursor:pointer;transition:background .25s,box-shadow .25s}
+.ox-w2 button:hover{background:rgba(244,246,245,.08)}
+.ox-w2 button[aria-pressed=true]{background:linear-gradient(180deg,#3B4440,#2D3532);box-shadow:inset 0 1px 0 rgba(255,255,255,.12),0 6px 16px rgba(0,0,0,.3)}
+.ox-w2 svg{flex:none;width:26px;height:26px;color:#8C9691;transition:color .25s}.ox-w2 [aria-pressed=true] svg{color:var(--brand-hi)}
+.ox-w2 b{display:block;font-weight:500;line-height:1.35}.ox-w2 small{display:block;font-size:13px;line-height:1.35;color:#A9B3AE}
 .ox .ic{margin:0}.ox-c .ic{font-size:14px}
-.ox-a{display:flex;align-items:center;gap:14px;margin-top:auto;padding-top:8px}
+.ox-a{display:flex;align-items:center;gap:8px;margin-top:auto;padding-top:8px}
 .ox .ox-go{position:relative;isolation:isolate;flex:none;height:54px;padding:0 30px;border:0;background:none;color:#fff;font-weight:600;cursor:pointer}
-.ox-a small{font-size:13px;line-height:1.4;color:#A9B3AE}
-.ox .ox-l{display:inline-flex;align-items:center;gap:9px;min-height:44px;padding:0 16px 0 13px;border:0;border-radius:14px;background:none;color:#C5CDC9;font-size:15px;cursor:pointer;transition:background .2s,color .2s}.ox .ox-l svg{flex:none;width:19px;height:19px;color:#8C9691;transition:color .2s}
-.ox .ox-l:hover{background:rgba(244,246,245,.07);color:#fff}.ox .ox-l:hover svg{color:var(--brand-hi)}.ox-a .ox-l:first-child,.ox-s .ox-l{margin-left:-13px}
+.ox-a small{margin-left:10px;font-size:13px;line-height:1.4;color:#A9B3AE}
+.ox .ox-l{display:inline-flex;align-items:center;gap:10px;height:54px;padding:0 24px 0 20px;border:0;border-radius:18px;background:none;color:#D5DBD8;font-size:16px;cursor:pointer;transition:background .2s,color .2s}.ox .ox-l svg{flex:none;width:21px;height:21px;color:#A9B3AE;transition:color .2s}
+.ox .ox-l:hover{background:rgba(244,246,245,.1);color:#fff}.ox .ox-l:hover svg{color:#fff}
+.ox .ox-l.on{background:rgba(244,246,245,.09);color:#F4F6F5}.ox .ox-l.on:hover{background:rgba(244,246,245,.15)}
+.ox-s .ox-l{width:100%;justify-content:center;margin-top:20px;padding:0 16px}
 .ox-s{position:sticky;top:0;padding:26px 24px 24px}
 .ox-r{display:flex;align-items:center;gap:14px}.ox-r .ic{font-size:22px}
 .ox-r small{display:block;font-size:14px;color:#A9B3AE}.ox-r b{display:block;font-size:23px;font-weight:500;letter-spacing:-.02em;line-height:1.25;font-variant-numeric:tabular-nums}
 .ox-v{display:block;width:20px;height:20px;margin:10px 0 10px 12px;color:#7F8A85}
-.ox-s dl{display:grid;gap:11px;margin:20px 0 0;padding-top:18px;border-top:1px solid rgba(244,246,245,.1);font-size:15px}
+.ox-s dl{display:grid;gap:11px;margin:18px 0 0;padding-top:18px;background:linear-gradient(rgba(244,246,245,.055),rgba(244,246,245,.055)) top/calc(100% - 44px) 1px no-repeat;font-size:15px}
 .ox-s dl div{display:flex;justify-content:space-between;gap:14px}.ox-s dt{flex:none;color:#A9B3AE}.ox-s dd{margin:0;min-width:0;text-align:right;font-weight:500;font-variant-numeric:tabular-nums;overflow-wrap:anywhere}
-.ox-s .tm{display:flex;align-items:center;gap:10px;margin-top:18px;padding-top:16px;border-top:1px solid rgba(244,246,245,.1);font-size:15px;color:#A9B3AE}.ox-s .tm svg{width:20px;height:20px}.ox-s .tm b{margin-left:auto;font-family:"Space Mono",ui-monospace,monospace;font-weight:400;font-size:22px;line-height:1;color:#F4F6F5}
-.ox-s .ox-l{margin-top:8px}
+.ox-s .tm{display:flex;align-items:center;gap:6px;margin-top:18px;padding-top:17px;background:linear-gradient(rgba(244,246,245,.055),rgba(244,246,245,.055)) top/calc(100% - 44px) 1px no-repeat;font-size:15px;color:#A9B3AE}.ox-s .tm svg{width:20px;height:20px}.ox-s .tm b{margin-left:auto;font-family:"Space Mono",ui-monospace,monospace;font-weight:400;font-size:22px;line-height:1;color:var(--brand-hi)}
 .ox-w{display:grid;grid-template-columns:212px minmax(0,1fr);gap:10px;margin-bottom:10px}
 .ox-q{position:relative;width:212px;height:212px;padding:15px;border-radius:24px;background:#fff}.ox-q svg{display:block;width:100%;height:100%}
-.ox-q .ic{position:absolute;left:50%;top:50%;font-size:19px;transform:translate(-50%,-50%)}.ox-q .ic svg{width:56%;height:56%}
+.ox-q .ic{position:absolute;left:50%;top:50%;width:46px;height:46px;background:none;-webkit-mask:none;mask:none;transform:translate(-50%,-50%)}.ox-q .ic svg{width:100%;height:100%}.ox-q .ic svg *{fill:var(--c)}
 .ox-cp{display:grid;grid-auto-rows:minmax(64px,1fr);gap:10px}
 .ox-cp>*{display:flex;flex-direction:column;justify-content:center;align-items:flex-start;gap:3px;width:100%;padding:8px 18px;border:0;border-radius:20px;background:rgba(244,246,245,.055);text-align:left}
 .ox-cp small{font-size:13px;line-height:1.3;color:#A9B3AE}
@@ -852,16 +867,16 @@ body.go .copy .xc{animation:zin 1.1s cubic-bezier(.16,.8,.2,1) .4s both}
 .ox-cp .mo{font-family:"JetBrains Mono",ui-monospace,monospace;font-weight:400;font-size:13.5px;letter-spacing:-.01em}.ox-cp .mo.big{font-size:18px;letter-spacing:0}
 .ox-cp .ic{font-size:11px}.ox-cp .nt{width:100%}.ox-cp .nt em{display:flex;align-items:center;gap:6px;margin-left:auto;font-style:normal;font-weight:400;font-size:14px;color:#A9B3AE}.ox-cp .nt em svg{width:17px;height:17px}
 .ox-cp button{cursor:pointer;transition:background .2s}.ox-cp button:hover{background:rgba(244,246,245,.09)}
-.ox-cp button b>svg{flex:none;width:17px;height:17px;color:#7F8A85;transition:color .2s}.ox-cp button:hover b>svg{color:#F4F6F5}.ox-cp button.done b,.ox-cp button.done b>svg{color:var(--brand-hi)}
-.ox-k{display:flex;align-items:center;gap:13px;margin:0 0 18px;padding:4px 2px;font-size:14px;line-height:1.4;color:#A9B3AE}
+.ox-cp button b>svg{flex:none;width:22px;height:22px;color:#A9B3AE;transition:color .2s}.ox-cp button:hover b>svg{color:#F4F6F5}.ox-cp button.done b,.ox-cp button.done b>svg{color:var(--brand-hi)}
+.ox-k{display:flex;align-items:center;gap:14px;margin:0 0 18px;padding:13px 18px 14px 16px;border-radius:20px;background:rgba(255,170,40,.12);font-size:14px;line-height:1.4;color:#DDBE8C}
 .ox-k i{flex:none;display:grid;color:#FFB83D}.ox-k svg{width:28px;height:28px}
-.ox-k b{display:block;font-size:15px;font-weight:500;color:#F4F6F5}
+.ox-k b{display:block;font-size:15px;font-weight:500;color:#FFDFA8}
 /* the route on the "check" step */
-.ox-fl{display:grid;grid-template-columns:auto 1fr auto;align-items:center;gap:18px;margin:0 0 22px;padding:16px 18px;border-radius:22px;background:rgba(244,246,245,.055)}
+.ox-fl{display:grid;grid-template-columns:auto 1fr auto;align-items:center;gap:18px;margin:0 0 22px;padding:18px 20px;border-radius:22px;background:rgba(8,10,9,.5)}
 .ox-fl>span{display:flex;align-items:center;gap:12px;font-size:17px;font-weight:500;font-variant-numeric:tabular-nums}.ox-fl .ic{font-size:20px}
 .ox-fl u{position:relative;height:4px;border-radius:4px;background:rgba(244,246,245,.1)}
 .ox-fl u::before{content:"";position:absolute;left:0;top:0;bottom:0;width:var(--pr,4%);border-radius:4px;background:linear-gradient(90deg,var(--brand),var(--brand-hi));transition:width .9s cubic-bezier(.3,.7,.2,1)}
-.ox-fl u::after{content:"";position:absolute;left:var(--pr,4%);top:50%;width:12px;height:12px;margin:-6px 0 0 -6px;border-radius:50%;background:#fff;box-shadow:0 0 0 5px rgba(43,227,155,.22);transition:left .9s cubic-bezier(.3,.7,.2,1);animation:oxp 1.4s ease-in-out infinite}@keyframes oxp{50%{box-shadow:0 0 0 9px rgba(43,227,155,.08)}}
+.ox-fl u::after{content:"";position:absolute;left:var(--pr,4%);top:50%;width:12px;height:12px;margin:-6px 0 0 -6px;border-radius:50%;background:var(--brand-hi);box-shadow:0 0 0 5px rgba(43,227,155,.2);transition:left .9s cubic-bezier(.3,.7,.2,1);animation:oxp 1.4s ease-in-out infinite}@keyframes oxp{50%{box-shadow:0 0 0 9px rgba(43,227,155,.08)}}
 .ox-t{margin:0 0 6px 4px;padding:0;list-style:none}
 .ox-t li{position:relative;display:grid;grid-template-columns:32px 1fr auto;gap:14px;align-items:start;padding-bottom:20px;color:#8C9691;transition:color .4s}
 .ox-t li::before{content:"";position:absolute;left:15px;top:32px;bottom:0;width:2px;background:rgba(244,246,245,.1);transition:background .5s}
@@ -884,7 +899,7 @@ body.go .copy .xc{animation:zin 1.1s cubic-bezier(.16,.8,.2,1) .4s both}
 .ox-o b{display:block;margin-bottom:3px;font-size:22px;font-weight:500;letter-spacing:-.015em;line-height:1.3;overflow-wrap:anywhere}.ox-o .cd{font-family:"Space Mono",ui-monospace,monospace;font-size:34px;font-weight:400;line-height:1.15;letter-spacing:.08em}
 .xc-back{display:block;width:calc(100% - 2.2em);min-height:44px;margin:.5em 1.1em .3em;border:0;border-radius:12px;background:rgba(43,227,155,.1);color:var(--brand-hi);font:inherit;font-size:.86em;font-weight:500;cursor:pointer}.xc-back[hidden]{display:none}.xc-back:hover{background:rgba(43,227,155,.17)}
 .xc-n.warn{color:#F7BE62}
-@media (max-width:760px){.prs{grid-template-columns:1fr;grid-template-rows:none}.pr.big{grid-row:auto;min-height:340px}.prs-h{flex-direction:column;align-items:flex-start}.ox[open]{grid-template-columns:1fr}.ox-w{grid-template-columns:1fr}}
+@media (max-width:760px){.prs{grid-template-columns:1fr;grid-template-rows:none}.pr.big{grid-row:auto;min-height:340px}.prs-h{flex-direction:column;align-items:flex-start}.ox[open]{grid-template-columns:1fr}.ox-w{grid-template-columns:1fr}.ox-s{order:-1;position:relative}.ox-w2{grid-auto-flow:row}.ox-2,.ox-2.n{grid-template-columns:1fr}}
 @media (prefers-reduced-motion:reduce){.pr.big::before,.ox[open],.ox[open]::backdrop,.ox-m.in>*{animation:none}.pr{transition:none}}
 </style>
 </head>
@@ -1780,7 +1795,7 @@ document.querySelectorAll('.btn .roll,.tr-a .roll').forEach(r=>{const s=r.datase
   const X=window.obmCalc;if(!X||!window.HTMLDialogElement)return;
   const I=X.icon,esc=s=>String(s).replace(/[&<>"']/g,c=>'&#'+c.charCodeAt(0)+';'),sv=(p,w)=>'<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="'+(w||1.7)+'" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">'+p+'</svg>';
   const CK=sv('<path d="M5 12.5l4.5 4.5L19 7.5"/>',2.6),WR=sv('<path d="M12 4l9 16H3zM12 10v4.5M12 17.4v.1"/>'),CP=sv('<rect x="8.5" y="8.5" width="11" height="11" rx="3"/><path d="M15.5 5.5v-.2a1.8 1.8 0 0 0-1.8-1.8H6.3a2.8 2.8 0 0 0-2.8 2.8v7.4a1.8 1.8 0 0 0 1.8 1.8h.2"/>'),
-    CLK=sv('<circle cx="12" cy="12" r="8.5"/><path d="M12 7.2V12l3.2 2"/>'),PEN=sv('<path d="M4.5 19.5l.9-4L15.8 5.1a2.1 2.1 0 0 1 3 0l.1.1a2.1 2.1 0 0 1 0 3L8.5 18.6zM13.8 7.1l3.1 3.1"/>'),CHAT=sv('<path d="M12 4.5c4.7 0 8.5 3.1 8.5 7s-3.8 7-8.5 7c-1 0-2-.1-2.9-.4L4.8 19.6l1-3.4c-1.4-1.2-2.3-2.9-2.3-4.7 0-3.9 3.8-7 8.5-7zM8.5 11.5h.1M12 11.5h.1M15.5 11.5h.1"/>'),WAL=sv('<path d="M17.5 8V6.3a1.8 1.8 0 0 0-2.2-1.7L5.2 7A2.2 2.2 0 0 0 3.5 9.1V17a2.5 2.5 0 0 0 2.5 2.5h12a2.5 2.5 0 0 0 2.5-2.5v-6.5A2.5 2.5 0 0 0 18 8H5M16.5 13.8h.1"/>'),PIN=sv('<path d="M12 20.5s6.5-5.7 6.5-10.5a6.5 6.5 0 1 0-13 0c0 4.8 6.5 10.5 6.5 10.5z"/><circle cx="12" cy="10" r="2.3"/>'),DOC=sv('<path d="M6 3.8h12v16.4l-2.4-1.5-2.4 1.5-2.4-1.5-2.4 1.5L6 18.7zM9 8.5h6M9 12.3h6"/>'),CARD=sv('<rect x="3" y="5.5" width="18" height="13" rx="3"/><path d="M3 10h18M7 14.8h3"/>'),CASH=sv('<rect x="2.5" y="6.5" width="19" height="11" rx="2.5"/><circle cx="12" cy="12" r="2.6"/><path d="M6 12h.1M18 12h.1"/>');
+    CLK=sv('<circle cx="12" cy="12" r="8.5"/><path d="M12 7.2V12l3.2 2"/>'),CALC=sv('<rect x="5" y="3.5" width="14" height="17" rx="3"/><path d="M8.5 7.5h7M8.7 12h.1M12 12h.1M15.3 12h.1M8.7 16h.1M12 16h.1M15.3 16h.1"/>'),PEN=sv('<path d="M4.5 19.5l.9-4L15.8 5.1a2.1 2.1 0 0 1 3 0l.1.1a2.1 2.1 0 0 1 0 3L8.5 18.6zM13.8 7.1l3.1 3.1"/>'),CHAT=sv('<path d="M12 4.5c4.7 0 8.5 3.1 8.5 7s-3.8 7-8.5 7c-1 0-2-.1-2.9-.4L4.8 19.6l1-3.4c-1.4-1.2-2.3-2.9-2.3-4.7 0-3.9 3.8-7 8.5-7zM8.5 11.5h.1M12 11.5h.1M15.5 11.5h.1"/>'),WAL=sv('<path d="M17.5 8V6.3a1.8 1.8 0 0 0-2.2-1.7L5.2 7A2.2 2.2 0 0 0 3.5 9.1V17a2.5 2.5 0 0 0 2.5 2.5h12a2.5 2.5 0 0 0 2.5-2.5v-6.5A2.5 2.5 0 0 0 18 8H5M16.5 13.8h.1"/>'),PIN=sv('<path d="M12 20.5s6.5-5.7 6.5-10.5a6.5 6.5 0 1 0-13 0c0 4.8 6.5 10.5 6.5 10.5z"/><circle cx="12" cy="10" r="2.3"/>'),DOC=sv('<path d="M6 3.8h12v16.4l-2.4-1.5-2.4 1.5-2.4-1.5-2.4 1.5L6 18.7zM9 8.5h6M9 12.3h6"/>'),CARD=sv('<rect x="3" y="5.5" width="18" height="13" rx="3"/><path d="M3 10h18M7 14.8h3"/>'),CASH=sv('<rect x="2.5" y="6.5" width="19" height="11" rx="2.5"/><circle cx="12" cy="12" r="2.6"/><path d="M6 12h.1M18 12h.1"/>');
   const N={tron:['TRC-20','trx','≈ 2 хв',19],eth:['ERC-20','eth','≈ 4 хв',12],bsc:['BEP-20','bnb','≈ 1 хв',15],btc:['Bitcoin','btc','10–30 хв',2],sol:['Solana','sol','≈ 1 хв',32]};
   const NET={usdt:['tron','eth','bsc'],usdc:['eth','sol','bsc'],btc:['btc'],eth:['eth'],sol:['sol'],trx:['tron']};
   const PAYTO={tron:'TDemo0kQxWm4RrYb9NcVfHs2LpZt8GjKuE',eth:'0xDemo7a41c09E5b2F83d6A17c4e90B35f8D2a6C1',bsc:'0xDemo2c8F61b7D094e3A5f12C6b8E70d9A41b3F5',btc:'bc1qdemo7x0k4m9w2r5t8y3u6p0a7s4d9f2gob',sol:'Demo0vRw5Ytq8NzKc3HbXp7LmGf2JsUe9DaTk4VoWl0',card:'0000 1111 2222 3334'};
@@ -1790,9 +1805,9 @@ document.querySelectorAll('.btn .roll,.tr-a .roll').forEach(r=>{const s=r.datase
   const luhn=v=>{const a=v.replace(/\D/g,'');if(a.length!==16)return false;let s=0;[...a].reverse().forEach((c,i)=>{let n=+c;if(i%2){n*=2;if(n>9)n-=9}s+=n});return s%10===0};
   const brand=v=>/^4/.test(v)?'Visa':/^(5[1-5]|2[2-7])/.test(v)?'Mastercard':'';
   const d=document.createElement('dialog');d.className='ox';d.setAttribute('aria-labelledby','oxT');d.setAttribute('data-lenis-prevent','');
-  d.innerHTML='<section class="ox-main"><div class="ox-h"><h2 id="oxT">Обмін</h2><button class="ox-x" type="button" aria-label="Закрити">'+sv('<path d="M5 5l14 14M19 5L5 19"/>',2).replace('<svg','<svg width="22" height="22"')+'</button></div><ol class="ox-p"></ol><div class="ox-m"></div></section><aside class="ox-s" aria-label="Твоя заявка"></aside>';
+  d.innerHTML='<section class="ox-main"><h2 id="oxT" tabindex="-1" autofocus>Обмін</h2><ol class="ox-p"></ol><div class="ox-m"></div></section><aside class="ox-s" aria-label="Твоя заявка"><button class="ox-x" type="button" aria-label="Закрити">'+sv('<path d="M6 6l12 12M18 6L6 18"/>',1.8).replace('<svg','<svg width="24" height="24"')+'</button><div></div></aside>';
   document.body.appendChild(d);
-  const M=d.querySelector('.ox-m'),S=d.querySelector('.ox-s'),Pn=d.querySelector('.ox-p');
+  const M=d.querySelector('.ox-m'),S=d.querySelector('.ox-s>div'),Pn=d.querySelector('.ox-p');
   let o=null,run=0,tick=0,help=false;
   const fa=()=>X.fiat(o.a),fb=()=>X.fiat(o.b),cashIn=()=>fa()&&o.pay==='cash',cardIn=()=>fa()&&o.pay==='card',cashOut=()=>fb()&&o.out==='cash',cardOut=()=>fb()&&o.out==='card';
   const back=document.createElement('button');back.type='button';back.className='xc-back';back.hidden=true;document.getElementById('xc').appendChild(back);back.addEventListener('click',()=>show(o.step));
@@ -1810,26 +1825,29 @@ document.querySelectorAll('.btn .roll,.tr-a .roll').forEach(r=>{const s=r.datase
     S.innerHTML=line(o.a,'Віддаєш',o.give)+sv('<path d="M12 4v16M6 14l6 6 6-6"/>').replace('<svg','<svg class="ox-v"')+line(o.b,'Отримуєш',o.get)
     +'<dl>'+r('Курс',o.rate)+r('Комісія 1%',o.fee)+'</dl><dl>'+r('Заявка',o.step?'№ '+o.id:'')+r('Надсилаєш',cashIn()?'Готівкою, '+o.city:cardIn()?'З картки'+(o.from.length===4?' •• '+o.from:''):netName(o.a,o.sn))
     +r('Куди',cashOut()?'Готівкою, '+o.city:cardOut()?'На картку'+(luhn(o.card)?' •• '+o.card.slice(-4):''):netName(o.b,o.rn)+(RX[o.rn].test(o.addr)?', '+cut(o.addr):''))+r('Контакт',o.tel)+'</dl>'
-    +(o.step===1?'<div class="tm">'+CLK+'<span>Курс діє ще</span><b data-t></b></div>':'')+(o.step===0?'<button type="button" class="ox-l" data-do="new">'+PEN+'Змінити суму</button>':'');clock()}
+    +(o.step===1?'<div class="tm">'+CLK+'<span>Курс діє ще</span><b data-t></b></div>':'')+(o.step===0?'<button type="button" class="ox-l on" data-do="new">'+CALC+'Змінити суму</button>':'');clock()}
   function paint(html,anim){M.classList.toggle('in',!!anim);M.innerHTML=html;aside();if(window.grvSquircle)grvSquircle()}
   function go(n,keepTime){run++;o.step=n;if(n===1&&!(keepTime&&o.end>Date.now()))o.end=Date.now()+hold()*6e4;
     Pn.style.setProperty('--st',n+1);Pn.innerHTML=['Деталі','Оплата','Перевірка','Готово'].map((t,i)=>'<li class="'+(i<n?'ok':i===n?'now':'')+'"><button type="button" data-g="'+i+'"'+(i===n?' aria-current="step"':'')+'>'+t+'</button></li>').join('');
     paint([details,send,check,done][n](),true);if(n===2)play();d.scrollTop=0}
   const chips=(name,arr,cur)=>'<div class="ox-c">'+arr.map(x=>'<button type="button" class="'+(x[2]?'':'tx')+'" data-n="'+name+'" data-v="'+x[0]+'" aria-pressed="'+(x[0]===cur)+'">'+(x[2]||'')+x[1]+'</button>').join('')+'</div>';
   const nets=(k,name,cur)=>chips(name,NET[k].map(n=>[n,netName(k,n),I(N[n][1])]),cur),fs=(t,h)=>'<fieldset class="ox-f"><legend>'+t+'</legend>'+h+'</fieldset>';
-  const way=(name,cur,arr)=>'<div class="ox-w2">'+arr.map(x=>'<button type="button" data-n="'+name+'" data-v="'+x[0]+'" aria-pressed="'+(x[0]===cur)+'">'+x[1]+x[2]+'</button>').join('')+'</div>';
-  const COINS=['usdt','btc','eth','usdc','sol','trx'],cur=(arr)=>chips('b',arr.map(k=>[k,up(k),I(k)]),o.b);
+  const way=(name,cur,arr)=>'<div class="ox-w2">'+arr.map(x=>'<button type="button" data-n="'+name+'" data-v="'+x[0]+'" aria-pressed="'+(x[0]===cur)+'">'+x[1]+'<span><b>'+x[2]+'</b><small>'+x[3]+'</small></span></button>').join('')+'</div>';
+  // a drop-down keeps its size however many currencies or cities are added; items: [value, title, icon, note]
+  const sel=(name,label,arr,cur)=>{const c=arr.find(x=>x[0]===cur)||arr[0],in_='<small>'+label+'</small><b>'+(c[2]||'')+c[1]+'</b>';if(arr.length<2)return '<div class="ox-d"><div class="ox-in">'+in_+'</div></div>';
+    return '<div class="ox-d"><button type="button" class="ox-in" data-sel="'+name+'" aria-haspopup="listbox" aria-expanded="false">'+in_+'</button><div class="ox-dl" role="listbox" aria-label="'+label+'" hidden><div data-lenis-prevent>'+arr.map(x=>'<button type="button" role="option" class="'+(x[2]?'':'tx')+'" data-n="'+name+'" data-v="'+x[0]+'" aria-selected="'+(x===c)+'">'+(x[2]||'')+x[1]+(x[3]?'<small>'+x[3]+'</small>':'')+'</button>').join('')+'</div></div></div>'};
+  const two=(a,b,n)=>'<div class="ox-f ox-2'+(n?' n':'')+'">'+a+b+'</div>',note=k=>(document.querySelector('#xc [data-k='+k+'] small')||{}).textContent||'';
+  const COINS=['usdt','btc','eth','usdc','sol','trx'],cur=(t,arr)=>sel('b',t,arr.map(k=>[k,up(k),I(k),note(k)]),o.b),city=()=>sel('city','Місто',CITY.map(c=>[c,c]),o.city),money=()=>cur('Валюта',['uah','usd','eur']);
   // the way to receive decides the currency: a card or cash means money, a wallet means a coin
   function setB(k){Object.assign(o,X.quote(o.a,k,o.n));o.rn=(NET[k]||[])[0];if(o.rn&&!RX[o.rn].test(o.addr))o.addr='';X.pick(o.a,k)}
   function setOut(v){if(v==='crypto'&&fb()){o.lf=o.b;setB(o.lc||(o.a==='usdt'?'btc':'usdt'))}else if(v!=='crypto'&&!fb()){o.lc=o.b;setB(o.lf||'uah')}}
-  const field=(id,label,v,ph,err,extra,attr)=>'<div class="ox-f"><label for="'+id+'">'+label+'</label><div class="ox-in"><input id="'+id+'" autocomplete="off" spellcheck="false" '+(attr||'')+' value="'+esc(v)+'" placeholder="'+ph+'" aria-describedby="'+id+'E">'+(extra||'')+'</div><p class="ox-e" id="'+id+'E">'+err+'</p></div>';
-  function details(){let h='';
-    if(!fa())h+=NET[o.a].length<2?'':fs('З якої мережі надсилаєш '+up(o.a),nets(o.a,'sn',o.sn));
-    else{h+=fs('Як віддаєш гроші',way('pay',o.pay,[['card',CARD,'З картки'],['cash',CASH,'Готівкою']]));
-      h+=o.pay==='cash'?fs('Місто',chips('city',CITY.map(c=>[c,c]),o.city)):field('oxF','Останні 4 цифри твоєї картки',o.from,'0000','Введи 4 цифри картки, з якої платитимеш.','','inputmode="numeric" maxlength="4"')}
-    if(!fa())h+=fs('Як отримати',way('out',o.out,[['card',CARD,'На картку'],['cash',CASH,'Готівкою'],['crypto',WAL,'На гаманець']]))+fs(fb()?'Валюта':'Монета',cur(fb()?['uah','usd','eur']:COINS.filter(k=>k!==o.a)));
-    if(!fb())h+=(NET[o.b].length<2?'':fs('У якій мережі отримати '+up(o.b),nets(o.b,'rn',o.rn)))+field('oxA','Адреса твого гаманця, '+HINT[o.rn],o.addr,'Встав адресу','Адреса не схожа на '+netName(o.b,o.rn)+'. Перевір мережу або скопіюй її ще раз.','<button type="button" data-do="paste">Вставити</button>');
-    else h+=o.out==='cash'?fs('Місто',chips('city',CITY.map(c=>[c,c]),o.city)):field('oxK','Номер картки',o.card,'0000 0000 0000 0000','Перевір номер: у ньому має бути 16 цифр без помилок.','<span data-br>'+brand(o.card)+'</span>','inputmode="numeric" maxlength="19"');
+  const field=(id,label,v,ph,err,extra,attr)=>'<div class="ox-f"><div class="ox-in'+(extra?' r':'')+'"><label for="'+id+'">'+label+'</label><input id="'+id+'" autocomplete="off" spellcheck="false" '+(attr||'')+' value="'+esc(v)+'" placeholder="'+ph+'" aria-describedby="'+id+'E">'+(extra||'')+'</div><p class="ox-e" id="'+id+'E">'+err+'</p></div>';
+  function details(){let h='';const cash=[CASH,'Готівкою','У точці обміну'];
+    if(!fa())h+=(NET[o.a].length<2?'':fs('З якої мережі надсилаєш '+up(o.a),nets(o.a,'sn',o.sn)))+fs('Як отримати',way('out',o.out,[['card',CARD,'На картку','Visa, Mastercard'],['cash',...cash],['crypto',WAL,'На гаманець','Криптовалютою']]));
+    else h+=fs('Як віддаєш гроші',way('pay',o.pay,[['card',CARD,'З картки','Visa, Mastercard'],['cash',...cash]]))+(o.pay==='cash'?'<div class="ox-f">'+city()+'</div>':field('oxF','Останні 4 цифри твоєї картки',o.from,'0000','Введи 4 цифри картки, з якої платитимеш.','','inputmode="numeric" maxlength="4"'));
+    if(!fb())h+=two(cur('Монета',COINS.filter(k=>k!==o.a)),sel('rn','Мережа',NET[o.b].map(n=>[n,netName(o.b,n),I(N[n][1]),N[n][2]]),o.rn))+field('oxA','Адреса твого гаманця, '+HINT[o.rn],o.addr,'Встав адресу','Адреса не схожа на '+netName(o.b,o.rn)+'. Перевір мережу або скопіюй її ще раз.','<button type="button" data-do="paste">Вставити</button>');
+    else if(o.out==='cash')h+=two(money(),city());
+    else h+=two(money(),field('oxK','Номер картки',o.card,'0000 0000 0000 0000','Перевір номер: у ньому має бути 16 цифр без помилок.','<span data-br>'+brand(o.card)+'</span>','inputmode="numeric" maxlength="19"'),1);
     return h+field('oxC','Telegram або телефон, щоб надіслати статус',o.tel,'@нікнейм або +380','Залиш контакт, інакше ми не зможемо написати про заявку.')+'<div class="ox-a"><button type="button" class="ox-go cta" data-do="next">Створити заявку</button><small>Створюючи заявку, ти погоджуєшся з правилами обміну.</small></div>'}
   // a real QR code: version 4, level Q, byte mode (up to 46 characters), so the middle can hold the coin's icon
   function qrBits(t){const n=33,D=[],put=(v,l)=>{for(let i=l-1;i>=0;i--)D.push(v>>i&1)};put(4,4);put(t.length,8);[...t].forEach(c=>put(c.charCodeAt(0),8));put(0,Math.min(4,384-D.length));while(D.length%8)D.push(0);for(let p=0;D.length<384;p++)put(p%2?17:236,8);
@@ -1847,12 +1865,12 @@ document.querySelectorAll('.btn .roll,.tr-a .roll').forEach(r=>{const s=r.datase
     let k=0;for(let c=n-1;c>0;c-=2){if(c===6)c=5;for(let v=0;v<n;v++)for(let j=0;j<2;j++){const x=c-j,y=((c+1)&2)===0?n-1-v:v;if(!R[y][x]){const b=k<800?S[k>>3]>>(7-(k&7))&1:0;k++;M[y][x]=b^((x+y)%2===0?1:0)}}}
     return M}
   function qrSvg(t){const M=qrBits(t),n=33,eye=(x,y)=>(x<7&&y<7)||(x>25&&y<7)||(x<7&&y>25),hole=(x,y)=>x>11&&x<21&&y>11&&y<21,on=(x,y)=>x<n&&M[y][x]&&!eye(x,y)&&!hole(x,y);let r='';
-    for(let y=0;y<n;y++)for(let x=0;x<n;x++)if(on(x,y)){let w=1;while(on(x+w,y))w++;r+='<rect x="'+x+'" y="'+(y+.04)+'" width="'+w+'" height=".92" rx=".46"/>';x+=w}
+    for(let y=0;y<n;y++)for(let x=0;x<n;x++)if(on(x,y)){let w=1;while(on(x+w,y))w++;r+='M'+x+' '+y+'h'+w+'v1h-'+w+'z';x+=w}
     const e=(x,y)=>'<rect x="'+(x+.5)+'" y="'+(y+.5)+'" width="6" height="6" rx="1.9" fill="none" stroke="#0F0F0F"/><rect x="'+(x+2)+'" y="'+(y+2)+'" width="3" height="3" rx="1"/>';
-    return '<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 33 33" fill="#0F0F0F" aria-hidden="true">'+r+e(0,0)+e(26,0)+e(0,26)+'</svg>'}
+    return '<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 33 33" fill="#0F0F0F" aria-hidden="true"><path shape-rendering="crispEdges" d="'+r+'"/>'+e(0,0)+e(26,0)+e(0,26)+'</svg>'}
   const qr=(k,t)=>'<div class="ox-q" role="img" aria-label="QR-код з адресою">'+qrSvg(t)+I(k)+'</div>';
   const cp=(t,v,copy,c)=>'<button type="button" data-cp="'+esc(copy)+'" aria-label="Скопіювати: '+t.toLowerCase()+'"><small>'+t+'</small><b class="'+(c||'')+'"><span>'+esc(v)+'</span>'+CP+'</b></button>';
-  const warn=(t,p)=>'<p class="ox-k"><i>'+WR+'</i><span><b>'+t+'</b>'+p+'</span></p>',sup=()=>'<button type="button" class="ox-l" data-do="help">'+CHAT+'Написати в підтримку</button>';
+  const warn=(t,p)=>'<p class="ox-k"><i>'+WR+'</i><span><b>'+t+'</b>'+p+'</span></p>',sup=c=>'<button type="button" class="ox-l '+(c||'')+'" data-do="help">'+CHAT+'Написати в підтримку</button>';
   const raw=()=>String(o.give).replace(/\s/g,'').replace(',','.');
   function send(){const fresh=o.fresh?warn('Ми оновили курс','Час вийшов, тому перевір нову суму справа.'):'';o.fresh=false;const btn=t=>'<div class="ox-a"><button type="button" class="ox-go cta" data-do="paid">'+t+'</button><button type="button" class="ox-l" data-do="back">'+PEN+'Змінити деталі</button></div>';
     if(cashIn())return '<h3>Привези '+esc(o.give)+' '+up(o.a)+'</h3><p class="ld">Покажи код у точці, і касир одразу знайде твою заявку.</p>'+fresh+'<div class="ox-o"><div><small>'+DOC+'Код заявки</small><b class="cd">'+o.code+'</b></div><div><small>'+PIN+'Точка</small><b>'+esc(o.city)+'</b><small>Адресу надішлемо на '+esc(o.tel||'твій контакт')+'</small></div></div>'+warn('Курс тримаємо 60 хвилин','Якщо запізнишся, покажемо новий, і ти вирішиш, чи міняти.')+btn('Готівку передано');
@@ -1861,7 +1879,7 @@ document.querySelectorAll('.btn .roll,.tr-a .roll').forEach(r=>{const s=r.datase
   const flow=()=>[cashIn()?['Приймаємо готівку','Касир перераховує суму']:cardIn()?['Чекаємо на переказ','Банк підтверджує оплату']:['Чекаємо на монети','Мережа '+netName(o.a,o.sn)+' підтверджує переказ',N[o.sn][3]],
     fa()?['Перевіряємо адресу','Чи можна безпечно надіслати '+up(o.b)]:['Перевіряємо монети','Чи не повʼязані вони зі злочинами'],
     cashOut()?['Готуємо готівку','Точка: '+esc(o.city)]:cardOut()?['Переказуємо на картку',luhn(o.card)?'•• '+o.card.slice(-4):'За номером із заявки']:['Надсилаємо '+up(o.b),'Мережа '+netName(o.b,o.rn)]];
-  function check(){return '<h3>Обмін триває</h3><p class="ld">Вікно можна закрити: статус надішлемо на '+esc(o.tel||'твій контакт')+'.</p><div class="ox-fl"><span>'+I(o.a)+esc(o.give)+' '+up(o.a)+'</span><u></u><span>'+I(o.b)+esc(o.get)+' '+up(o.b)+'</span></div><ol class="ox-t" aria-live="polite">'+flow().map(f=>'<li><i>'+CK+'</i><span><b>'+f[0]+'</b><small>'+f[1]+'</small></span><em></em></li>').join('')+'</ol><div class="ox-a">'+sup()+'</div>'}
+  function check(){return '<div class="ox-fl"><span>'+I(o.a)+esc(o.give)+' '+up(o.a)+'</span><u></u><span>'+I(o.b)+esc(o.get)+' '+up(o.b)+'</span></div><h3>Обмін триває</h3><p class="ld">Вікно можна закрити: статус надішлемо на '+esc(o.tel||'твій контакт')+'.</p><ol class="ox-t" aria-live="polite">'+flow().map(f=>'<li><i>'+CK+'</i><span><b>'+f[0]+'</b><small>'+f[1]+'</small></span><em></em></li>').join('')+'</ol><div class="ox-a">'+sup('on')+'</div>'}
   async function play(){const id=run,wait=ms=>new Promise(r=>setTimeout(r,ms)),L=[...M.querySelectorAll('.ox-t li')],F=flow(),bar=v=>q('.ox-fl u').style.setProperty('--pr',v+'%');
     for(let i=0;i<L.length;i++){L[i].className='now';bar([14,48,80][i]);const em=L[i].querySelector('em'),n=F[i][2];
       if(n){for(let k=0;k<=8;k++){em.textContent=Math.round(n*k/8)+' / '+n;await wait(260);if(id!==run)return}}else{await wait(1700);if(id!==run)return}
@@ -1879,10 +1897,13 @@ document.querySelectorAll('.btn .roll,.tr-a .roll').forEach(r=>{const s=r.datase
     T.forEach(([s,ok])=>{const e=q(s);if(!e)return;e.closest('.ox-f').classList.toggle('bad',!ok);e.setAttribute('aria-invalid',!ok);if(!ok&&!first)first=e});if(first)first.focus();else go(1)}
   async function copy(b){const v=b.dataset.cp;try{await navigator.clipboard.writeText(v)}catch(e){const t=document.createElement('textarea');t.value=v;d.appendChild(t);t.select();document.execCommand('copy');t.remove()}
     clearTimeout(b._t);const l=b._l||(b._l=b.getAttribute('aria-label')),ic=h=>{b.querySelector('b>svg').outerHTML=h};b.classList.add('done');ic(CK);b.setAttribute('aria-label','Скопійовано');b._t=setTimeout(()=>{b.classList.remove('done');ic(CP);b.setAttribute('aria-label',l)},1800)}
-  d.addEventListener('click',async e=>{const b=e.target.closest('button');if(!b)return;
+  const lists=x=>M.querySelectorAll('[data-sel]').forEach(b=>{const on=b===x&&b.getAttribute('aria-expanded')!=='true';b.setAttribute('aria-expanded',on);b.nextElementSibling.hidden=!on;if(on){const c=b.nextElementSibling.querySelector('[aria-selected=true]');if(c)c.focus({preventScroll:true})}});
+  M.addEventListener('keydown',e=>{const b=M.querySelector('[data-sel][aria-expanded=true]');if(!b)return;if(e.key==='Escape'){e.preventDefault();e.stopPropagation();lists();b.focus();return}
+    if(e.key==='ArrowDown'||e.key==='ArrowUp'){e.preventDefault();const L=[...b.nextElementSibling.querySelectorAll('button')],i=L.indexOf(document.activeElement);L[Math.max(0,Math.min(L.length-1,i+(e.key==='ArrowDown'?1:-1)))].focus()}});
+  d.addEventListener('click',async e=>{const b=e.target.closest('button');if(!b||!b.dataset.sel)lists();if(!b)return;if(b.dataset.sel){lists(b);return}
     if(b.dataset.cp){copy(b);return}
     if(b.dataset.g){keep();go(+b.dataset.g,true);return}
-    if(b.dataset.n){keep();const n=b.dataset.n,v=b.dataset.v;if(n==='b')setB(v);else{if(n==='out')setOut(v);o[n]=v}if(n==='pay')o.end=0;paint(details());const f=M.querySelector('[data-n="'+n+'"][data-v="'+v+'"]');if(f)f.focus();return}
+    if(b.dataset.n){keep();const n=b.dataset.n,v=b.dataset.v;if(n==='b')setB(v);else{if(n==='out')setOut(v);o[n]=v}if(n==='pay')o.end=0;paint(details());const f=M.querySelector('[data-sel="'+n+'"]')||M.querySelector('[data-n="'+n+'"][data-v="'+v+'"]');if(f)f.focus();return}
     switch(b.dataset.do){case 'next':next();break;case 'back':go(0);break;case 'paid':go(2);break;case 'help':help=true;d.close();break;
       case 'new':o.step=0;d.close();document.getElementById('xcA').focus({preventScroll:true});break;
       case 'paste':try{const t=(await navigator.clipboard.readText()).trim(),i=q('#oxA');if(i&&t){i.value=t.slice(0,100);i.dispatchEvent(new Event('input',{bubbles:true}))}}catch(x){const i=q('#oxA');if(i)i.focus()}}});
