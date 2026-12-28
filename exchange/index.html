@@ -718,7 +718,8 @@ html,body{transition:background-color .7s ease}html:has(body.trust-page),body.tr
 /* ---- Exchange version: calculator, directions, request line ---- */
 .art .tm{font-family:"JetBrains Mono",ui-monospace,monospace}
 .ic-t{font-style:normal;font-weight:600;color:#fff}
-.xc{position:relative;width:clamp(360px,31vw,540px);margin-top:clamp(18px,2.6vh,30px);padding:clamp(8px,.62vw,11px);border-radius:clamp(24px,2vw,34px);background:rgba(244,246,245,.055);box-shadow:inset 0 0 0 1px rgba(244,246,245,.08);-webkit-backdrop-filter:blur(18px);backdrop-filter:blur(18px);font-size:clamp(14px,1.05vw,18px);opacity:0}
+.ic[style*="#26A17B"]{background:linear-gradient(155deg,#3DBE97,#168463)}.ic[style*="#F7931A"]{background:linear-gradient(155deg,#FFAE42,#EC7A0C)}.ic[style*="#627EEA"]{background:linear-gradient(155deg,#8DA2F8,#4A62D3)}.ic[style*="#2775CA"]{background:linear-gradient(155deg,#4A9AE8,#1B5DB0)}.ic[style*="#111417"]{background:linear-gradient(155deg,#9A5CF5,#1FB58C)}.ic[style*="#EB0029"]{background:linear-gradient(155deg,#FF4D5E,#CF0A27)}.ic[style*="#F0B90B"]{background:linear-gradient(155deg,#FBD04A,#DE9F00)}.ic[style*="#1D6FE0"]{background:linear-gradient(155deg,#3C8DF0,#0B55B5);color:#FFDD3C}.ic[style*="#3C7A57"]{background:linear-gradient(155deg,#5DB87C,#2B7547)}.ic[style*="#2B4C9B"]{background:linear-gradient(155deg,#4A5FCB,#1A2A86)}
+.xc{position:relative;z-index:3;width:clamp(360px,31vw,540px);margin-top:clamp(18px,2.6vh,30px);padding:clamp(8px,.62vw,11px);border-radius:clamp(24px,2vw,34px);background:rgba(244,246,245,.055);box-shadow:inset 0 0 0 1px rgba(244,246,245,.08);-webkit-backdrop-filter:blur(18px);backdrop-filter:blur(18px);font-size:clamp(14px,1.05vw,18px);opacity:0}
 body.go .copy .xc{animation:zin 1.1s cubic-bezier(.16,.8,.2,1) .4s both}
 .xc-r{position:relative;display:grid;grid-template-columns:minmax(0,1fr) auto;align-items:center;column-gap:12px;padding:.72em .8em .78em 1.1em;border-radius:clamp(17px,1.45vw,24px);background:rgba(15,15,15,.55);transition:background .2s}
 .xc-r:focus-within{background:rgba(15,15,15,.8)}
@@ -735,9 +736,9 @@ body.go .copy .xc{animation:zin 1.1s cubic-bezier(.16,.8,.2,1) .4s both}
 .xc-s svg{display:block;width:18px;height:18px;margin:auto}
 .xc-r[data-side=B]{margin-top:6px}
 .xc-m{position:absolute;z-index:6;right:0;top:calc(100% + 6px);display:none;width:min(290px,100%);overflow:hidden;padding:6px;border-radius:20px;background:#1D2220;box-shadow:0 18px 50px rgba(0,0,0,.5),inset 0 0 0 1px rgba(244,246,245,.08)}
-.xc-ml{max-height:252px;overflow:auto;overscroll-behavior:contain;padding-right:4px;border-radius:14px}
-.xc-ml::-webkit-scrollbar{width:5px}.xc-ml::-webkit-scrollbar-track,.xc-ml::-webkit-scrollbar-corner{background:transparent}.xc-ml::-webkit-scrollbar-thumb{border-radius:9px;background:#3A423E}.xc-ml::-webkit-scrollbar-thumb:hover{background:#4A534F}
-@supports not selector(::-webkit-scrollbar){.xc-ml{scrollbar-width:thin;scrollbar-color:#3A423E transparent}}
+.xc-ml{display:grid;gap:6px;max-height:282px;overflow:auto;overscroll-behavior:contain;padding-right:6px;border-radius:14px}
+.xc-ml::-webkit-scrollbar{width:9px}.xc-ml::-webkit-scrollbar-track,.xc-ml::-webkit-scrollbar-corner{background:transparent}.xc-ml::-webkit-scrollbar-thumb{border-radius:9px;background:#2F3633}.xc-ml::-webkit-scrollbar-thumb:hover{background:#3D4541}
+@supports not selector(::-webkit-scrollbar){.xc-ml{scrollbar-color:#2F3633 transparent}}
 .xc-m.up{top:auto;bottom:calc(100% + 6px)}
 .xc-m.open{display:block}
 .xc-m button{display:flex;align-items:center;gap:.6em;width:100%;min-height:42px;padding:0 .6em 0 calc(21px - 1em);border:0;border-radius:12px;background:none;color:var(--text);font:inherit;font-size:.94em;text-align:left;cursor:pointer}
@@ -785,7 +786,7 @@ body.go .copy .xc{animation:zin 1.1s cubic-bezier(.16,.8,.2,1) .4s both}
 .pr.big .pr-v{font-size:clamp(46px,4.3vw,82px);line-height:1.1}
 .pr.big .pr-s{height:44%;--l:#fff}.pr.big .pr-s .a{opacity:.14}
 /* ---- Exchange: two windows, the form on the left and the order summary on the right ---- */
-.ox{width:min(1000px,calc(100vw - 32px));max-height:calc(100vh - 32px);margin:auto;padding:0;overflow:auto;border:0;background:none;color:#F4F6F5;font-size:16px;line-height:1.45;scrollbar-width:none}
+.ox{width:min(1060px,calc(100vw - 32px));max-height:calc(100vh - 32px);margin:auto;padding:0;overflow:auto;border:0;background:none;color:#F4F6F5;font-size:16px;line-height:1.45;scrollbar-width:none}
 .ox[open]{display:grid;grid-template-columns:minmax(0,1fr) 332px;gap:14px;align-items:start;animation:oxi .45s cubic-bezier(.2,.8,.2,1)}
 .ox::-webkit-scrollbar{display:none}
 .ox::backdrop{background:rgba(6,9,8,.82)}.ox[open]::backdrop{animation:oxb .35s ease}
@@ -798,9 +799,11 @@ body.go .copy .xc{animation:zin 1.1s cubic-bezier(.16,.8,.2,1) .4s both}
 .ox-h h2{margin:0;font-size:28px;font-weight:500;letter-spacing:-.025em;line-height:1.2}
 .ox-x{display:grid;place-items:center;width:44px;height:44px;padding:0;border:0;border-radius:14px;background:rgba(244,246,245,.07);cursor:pointer}
 .ox-x:hover{background:rgba(244,246,245,.14)}
-.ox-p{display:grid;grid-template-columns:repeat(4,1fr);gap:8px;margin:16px 0 24px;padding:0;list-style:none}
-.ox-p button{width:100%;min-height:44px;padding:10px 0 0;border:0;border-top:3px solid rgba(244,246,245,.13);background:none;color:#9AA5A0;font-size:14px;text-align:left;cursor:pointer;transition:border-color .4s,color .4s}
-.ox-p .ok button{border-color:var(--brand)}.ox-p .now button{border-color:var(--brand-hi);color:#F4F6F5}
+.ox-p{position:relative;display:grid;grid-template-columns:repeat(4,1fr);margin:14px 0 22px;padding:0;list-style:none}
+.ox-p::before,.ox-p::after{content:"";position:absolute;left:0;top:0;height:5px;border-radius:5px}.ox-p::before{width:100%;background:rgba(244,246,245,.1)}.ox-p::after{width:calc(var(--st,1)*25%);background:linear-gradient(90deg,var(--brand),var(--brand-hi));transition:width .6s cubic-bezier(.2,.8,.2,1)}
+.ox-p li{position:relative}.ox-p li+li::before{content:"";position:absolute;z-index:1;left:-1px;top:0;width:2px;height:5px;background:#171C1A}
+.ox-p button{width:100%;min-height:44px;padding:14px 0 0;border:0;background:none;color:#8C9691;font-size:14px;text-align:left;cursor:pointer;transition:color .3s}
+.ox-p .ok button{color:#C5CDC9}.ox-p .now button{color:#F4F6F5;font-weight:500}.ox-p button:hover{color:#F4F6F5}
 .ox-m{display:flex;flex-direction:column;min-height:436px}
 .ox-m.in>*{animation:oxs .4s ease both}@keyframes oxs{from{opacity:0;transform:translateY(8px)}}
 .ox h3{margin:0 0 6px;font-size:22px;font-weight:500;letter-spacing:-.02em;line-height:1.25}
@@ -815,42 +818,52 @@ body.go .copy .xc{animation:zin 1.1s cubic-bezier(.16,.8,.2,1) .4s both}
 .ox-f input::placeholder{color:#7F8A85}.ox-f input:focus{border-color:var(--brand)}
 .ox-f.bad input{border-color:#FF6B72}
 .ox-e{display:none;margin:6px 0 0;font-size:14px;color:#FF8B90}.ox-f.bad .ox-e{display:block}
-.ox-c{display:flex;flex-wrap:wrap;gap:8px}
-.ox-c button,.ox-w2 button{border:0;background:rgba(244,246,245,.07);cursor:pointer;box-shadow:inset 0 0 0 1px transparent;transition:background .2s,box-shadow .2s}
-.ox-c button{display:inline-flex;align-items:center;gap:9px;min-height:44px;padding:0 15px 0 8px;border-radius:14px;font-size:15px}
-.ox-c button.tx{padding:0 16px}
-.ox-c button:hover,.ox-w2 button:hover{background:rgba(244,246,245,.12)}
-.ox-c button[aria-pressed=true],.ox-w2 button[aria-pressed=true]{background:rgba(43,227,155,.1);box-shadow:inset 0 0 0 1.5px var(--brand-hi)}
-.ox-w2{display:grid;grid-template-columns:1fr 1fr;gap:8px}
-.ox-w2 button{display:flex;align-items:center;gap:14px;min-height:72px;padding:12px 16px;border-radius:18px;text-align:left}
-.ox-w2 svg{flex:none;width:26px;height:26px;color:#A9B3AE}.ox-w2 [aria-pressed=true] svg{color:var(--brand-hi)}
-.ox-w2 b{display:block;font-weight:500}.ox-w2 small{display:block;font-size:14px;color:#A9B3AE}
+/* choices: one recessed track, the chosen option is a raised plate */
+.ox-c,.ox-w2{display:flex;gap:4px;padding:4px;border-radius:18px;background:rgba(8,10,9,.5);box-shadow:inset 0 0 0 1px rgba(244,246,245,.05)}
+.ox-c{width:fit-content;max-width:100%;flex-wrap:wrap}
+.ox-c button,.ox-w2 button{display:inline-flex;align-items:center;gap:9px;min-height:44px;padding:0 16px 0 8px;border:0;border-radius:14px;background:none;color:#A9B3AE;font-size:15px;cursor:pointer;transition:background .25s,color .25s,box-shadow .25s}
+.ox-c button.tx{padding:0 18px}
+.ox-c .ic{opacity:.6;transition:opacity .25s}
+.ox-c button:hover,.ox-w2 button:hover{color:#F4F6F5}.ox-c button:hover .ic{opacity:1}
+.ox-c button[aria-pressed=true],.ox-w2 button[aria-pressed=true]{background:linear-gradient(180deg,#3B4440,#2D3532);color:#fff;font-weight:500;box-shadow:inset 0 1px 0 rgba(255,255,255,.12),0 4px 12px rgba(0,0,0,.35)}.ox-c [aria-pressed=true] .ic{opacity:1}
+.ox-w2 button{flex:1;justify-content:center;min-height:52px;padding:0 12px;font-size:16px}
+.ox-w2 svg{flex:none;width:22px;height:22px}
 .ox .ic{margin:0}.ox-c .ic{font-size:14px}
-.ox-a{display:flex;align-items:center;gap:20px;margin-top:auto;padding-top:8px}
-.ox .ox-go{position:relative;isolation:isolate;flex:none;height:54px;padding:0 30px;border:0;background:none;color:#fff;font-weight:500;cursor:pointer}
+.ox-a{display:flex;align-items:center;gap:14px;margin-top:auto;padding-top:8px}
+.ox .ox-go{position:relative;isolation:isolate;flex:none;height:54px;padding:0 30px;border:0;background:none;color:#fff;font-weight:600;cursor:pointer}
 .ox-a small{font-size:13px;line-height:1.4;color:#A9B3AE}
-.ox .ox-l{min-height:44px;padding:0;border:0;background:none;color:#C5CDC9;font-size:15px;text-decoration:underline;text-decoration-color:rgba(244,246,245,.3);text-underline-offset:4px;cursor:pointer}
-.ox .ox-l:hover{color:#fff}
+.ox .ox-l{display:inline-flex;align-items:center;gap:9px;min-height:44px;padding:0 16px 0 13px;border:0;border-radius:14px;background:none;color:#C5CDC9;font-size:15px;cursor:pointer;transition:background .2s,color .2s}.ox .ox-l svg{flex:none;width:19px;height:19px;color:#8C9691;transition:color .2s}
+.ox .ox-l:hover{background:rgba(244,246,245,.07);color:#fff}.ox .ox-l:hover svg{color:var(--brand-hi)}.ox-a .ox-l:first-child,.ox-s .ox-l{margin-left:-13px}
 .ox-s{position:sticky;top:0;padding:26px 24px 24px}
 .ox-r{display:flex;align-items:center;gap:14px}.ox-r .ic{font-size:22px}
 .ox-r small{display:block;font-size:14px;color:#A9B3AE}.ox-r b{display:block;font-size:23px;font-weight:500;letter-spacing:-.02em;line-height:1.25;font-variant-numeric:tabular-nums}
 .ox-v{display:block;width:20px;height:20px;margin:10px 0 10px 12px;color:#7F8A85}
 .ox-s dl{display:grid;gap:11px;margin:20px 0 0;padding-top:18px;border-top:1px solid rgba(244,246,245,.1);font-size:15px}
 .ox-s dl div{display:flex;justify-content:space-between;gap:14px}.ox-s dt{flex:none;color:#A9B3AE}.ox-s dd{margin:0;min-width:0;text-align:right;font-weight:500;font-variant-numeric:tabular-nums;overflow-wrap:anywhere}
-.ox-s .tm{display:flex;align-items:center;justify-content:space-between;margin-top:20px;padding:13px 16px;border-radius:16px;background:rgba(43,227,155,.09);font-size:15px}.ox-s .tm b{font-family:"Space Mono",ui-monospace,monospace;font-weight:400;font-size:19px;color:var(--brand-hi)}
+.ox-s .tm{display:flex;align-items:center;gap:10px;margin-top:18px;padding-top:16px;border-top:1px solid rgba(244,246,245,.1);font-size:15px;color:#A9B3AE}.ox-s .tm svg{width:20px;height:20px}.ox-s .tm b{margin-left:auto;font-family:"Space Mono",ui-monospace,monospace;font-weight:400;font-size:22px;line-height:1;color:#F4F6F5}
 .ox-s .ox-l{margin-top:8px}
-.ox-w{display:grid;grid-template-columns:176px minmax(0,1fr);gap:22px;align-items:center;margin-bottom:14px}
-.ox-q{position:relative;width:176px;height:176px;padding:13px;border-radius:22px;background:#fff}.ox-q svg{display:block;width:100%;height:100%}
-.ox-q .ic{position:absolute;left:50%;top:50%;font-size:19px;transform:translate(-50%,-50%)}.ox-q::after{content:"";position:absolute;left:50%;top:50%;width:48px;height:48px;border-radius:14px;background:#fff;transform:translate(-50%,-50%)}.ox-q .ic{z-index:1}
-.ox-cp{display:grid;gap:8px}
-.ox-cp div{display:grid;grid-template-columns:minmax(0,1fr) auto;align-items:center;gap:2px 12px;padding:11px 8px 11px 16px;border-radius:18px;background:rgba(244,246,245,.055)}
-.ox-cp small{display:block;font-size:13px;color:#A9B3AE}.ox-cp b{display:block;font-weight:500;overflow-wrap:anywhere}.ox-cp .mo{font-family:"JetBrains Mono",ui-monospace,monospace;font-weight:400;font-size:14px;line-height:1.45}.ox-cp .nt{display:flex;align-items:center;gap:8px}.ox-cp .nt .ic{font-size:11px}
-.ox-cp button{display:grid;place-items:center;width:44px;height:44px;padding:0;border:0;border-radius:13px;background:rgba(244,246,245,.08);cursor:pointer;transition:background .2s,color .2s}.ox-cp button:hover{background:rgba(244,246,245,.16)}
-.ox-cp button svg{width:19px;height:19px}.ox-cp button.done{background:var(--brand-hi);color:#0F0F0F}
-.ox-k{display:flex;gap:10px;margin:0 0 18px;padding:13px 16px;border-radius:16px;background:rgba(245,165,36,.1);color:#F8D59A;font-size:15px}
-.ox-k svg{flex:none;width:20px;height:20px;margin-top:1px}
-.ox-t{margin:6px 0 18px;padding:0;list-style:none}
-.ox-t li{position:relative;display:grid;grid-template-columns:32px 1fr auto;gap:14px;align-items:start;padding-bottom:26px;color:#8C9691;transition:color .4s}
+.ox-w{display:grid;grid-template-columns:212px minmax(0,1fr);gap:10px;margin-bottom:10px}
+.ox-q{position:relative;width:212px;height:212px;padding:15px;border-radius:24px;background:#fff}.ox-q svg{display:block;width:100%;height:100%}
+.ox-q .ic{position:absolute;left:50%;top:50%;font-size:19px;transform:translate(-50%,-50%)}.ox-q .ic svg{width:56%;height:56%}
+.ox-cp{display:grid;grid-auto-rows:minmax(64px,1fr);gap:10px}
+.ox-cp>*{display:flex;flex-direction:column;justify-content:center;align-items:flex-start;gap:3px;width:100%;padding:8px 18px;border:0;border-radius:20px;background:rgba(244,246,245,.055);text-align:left}
+.ox-cp small{font-size:13px;line-height:1.3;color:#A9B3AE}
+.ox-cp b{display:flex;align-items:center;gap:9px;max-width:100%;font-weight:500;line-height:1.35;transition:color .2s}.ox-cp b>span{min-width:0;overflow-wrap:anywhere}
+.ox-cp .mo{font-family:"JetBrains Mono",ui-monospace,monospace;font-weight:400;font-size:13.5px;letter-spacing:-.01em}.ox-cp .mo.big{font-size:18px;letter-spacing:0}
+.ox-cp .ic{font-size:11px}.ox-cp .nt{width:100%}.ox-cp .nt em{display:flex;align-items:center;gap:6px;margin-left:auto;font-style:normal;font-weight:400;font-size:14px;color:#A9B3AE}.ox-cp .nt em svg{width:17px;height:17px}
+.ox-cp button{cursor:pointer;transition:background .2s}.ox-cp button:hover{background:rgba(244,246,245,.09)}
+.ox-cp button b>svg{flex:none;width:17px;height:17px;color:#7F8A85;transition:color .2s}.ox-cp button:hover b>svg{color:#F4F6F5}.ox-cp button.done b,.ox-cp button.done b>svg{color:var(--brand-hi)}
+.ox-k{display:flex;align-items:center;gap:13px;margin:0 0 18px;padding:4px 2px;font-size:14px;line-height:1.4;color:#A9B3AE}
+.ox-k i{flex:none;display:grid;color:#FFB83D}.ox-k svg{width:28px;height:28px}
+.ox-k b{display:block;font-size:15px;font-weight:500;color:#F4F6F5}
+/* the route on the "check" step */
+.ox-fl{display:grid;grid-template-columns:auto 1fr auto;align-items:center;gap:18px;margin:0 0 22px;padding:16px 18px;border-radius:22px;background:rgba(244,246,245,.055)}
+.ox-fl>span{display:flex;align-items:center;gap:12px;font-size:17px;font-weight:500;font-variant-numeric:tabular-nums}.ox-fl .ic{font-size:20px}
+.ox-fl u{position:relative;height:4px;border-radius:4px;background:rgba(244,246,245,.1)}
+.ox-fl u::before{content:"";position:absolute;left:0;top:0;bottom:0;width:var(--pr,4%);border-radius:4px;background:linear-gradient(90deg,var(--brand),var(--brand-hi));transition:width .9s cubic-bezier(.3,.7,.2,1)}
+.ox-fl u::after{content:"";position:absolute;left:var(--pr,4%);top:50%;width:12px;height:12px;margin:-6px 0 0 -6px;border-radius:50%;background:#fff;box-shadow:0 0 0 5px rgba(43,227,155,.22);transition:left .9s cubic-bezier(.3,.7,.2,1);animation:oxp 1.4s ease-in-out infinite}@keyframes oxp{50%{box-shadow:0 0 0 9px rgba(43,227,155,.08)}}
+.ox-t{margin:0 0 6px 4px;padding:0;list-style:none}
+.ox-t li{position:relative;display:grid;grid-template-columns:32px 1fr auto;gap:14px;align-items:start;padding-bottom:20px;color:#8C9691;transition:color .4s}
 .ox-t li::before{content:"";position:absolute;left:15px;top:32px;bottom:0;width:2px;background:rgba(244,246,245,.1);transition:background .5s}
 .ox-t li:last-child::before{display:none}
 .ox-t i{display:grid;place-items:center;width:32px;height:32px;border-radius:50%;box-shadow:inset 0 0 0 2px rgba(244,246,245,.16);transition:background .3s,box-shadow .3s}
@@ -858,13 +871,20 @@ body.go .copy .xc{animation:zin 1.1s cubic-bezier(.16,.8,.2,1) .4s both}
 .ox-t b{display:block;font-weight:500;line-height:32px}.ox-t small{display:block;font-size:14px;color:#A9B3AE}.ox-t em{font-style:normal;font-size:14px;line-height:32px;color:#A9B3AE;font-variant-numeric:tabular-nums}
 .ox-t .now,.ox-t .ok{color:#F4F6F5}
 .ox-t .now i{box-shadow:inset 0 0 0 2px rgba(43,227,155,.25);background:conic-gradient(var(--brand-hi) 25%,transparent 0);-webkit-mask:radial-gradient(circle,transparent 12.5px,#000 13px);mask:radial-gradient(circle,transparent 12.5px,#000 13px);animation:oxr .9s linear infinite}@keyframes oxr{to{transform:rotate(1turn)}}
-.ox-t .ok i{background:var(--brand-hi);box-shadow:none}.ox-t .ok i svg{opacity:1}.ox-t .ok::before{background:var(--brand)}
-.ox-g{display:grid;place-items:center;width:72px;height:72px;margin-bottom:18px;border-radius:50%;background:var(--brand-hi);color:#0F0F0F}.ox-g svg{width:34px;height:34px}
-.ox-o{display:grid;grid-template-columns:1fr 1fr;gap:10px;margin:0 0 18px}.ox-o div{padding:15px 18px;border-radius:18px;background:rgba(244,246,245,.055)}
-.ox-o small{display:block;font-size:13px;color:#A9B3AE}.ox-o b{display:block;font-size:18px;font-weight:500;overflow-wrap:anywhere}.ox-o .cd{font-family:"Space Mono",ui-monospace,monospace;font-size:30px;font-weight:400;line-height:1.25;letter-spacing:.08em}
+.ox-t .ok i{background:linear-gradient(155deg,var(--brand-hi),var(--brand));box-shadow:none}.ox-t .ok i svg{opacity:1}.ox-t .ok::before{background:var(--brand)}
+.ox-g{display:flex;align-items:center;gap:20px;margin:10px 0 26px}
+.ox-g>span:first-child{position:relative;flex:none}.ox-g .ic{font-size:38px}
+.ox-g>span:first-child i:last-child{position:absolute;right:-7px;bottom:-7px;display:grid;place-items:center;width:32px;height:32px;border-radius:50%;background:var(--brand-hi);color:#0F0F0F;box-shadow:0 0 0 4px #171C1A;animation:oxk .5s .25s cubic-bezier(.2,1.6,.4,1) both}@keyframes oxk{from{transform:scale(0)}}.ox-g>span:first-child i:last-child svg{width:17px;height:17px}
+.ox-g h3{margin:0;font-size:16px;font-weight:400;letter-spacing:0;color:#A9B3AE}.ox-g b{display:block;font-size:46px;font-weight:500;letter-spacing:-.035em;line-height:1.12;font-variant-numeric:tabular-nums}
+/* a ticket: two halves with a tear line */
+.ox-o{position:relative;display:grid;grid-template-columns:1fr 1fr;margin:0 0 18px;border-radius:24px;background:linear-gradient(180deg,rgba(244,246,245,.09),rgba(244,246,245,.05));-webkit-mask:radial-gradient(circle 10px at 50% 0,transparent 9.5px,#000 10px) top/100% 51% no-repeat,radial-gradient(circle 10px at 50% 100%,transparent 9.5px,#000 10px) bottom/100% 51% no-repeat;mask:radial-gradient(circle 10px at 50% 0,transparent 9.5px,#000 10px) top/100% 51% no-repeat,radial-gradient(circle 10px at 50% 100%,transparent 9.5px,#000 10px) bottom/100% 51% no-repeat}
+.ox-o::after{content:"";position:absolute;left:50%;top:20px;bottom:20px;border-left:2px dashed rgba(244,246,245,.16);margin-left:-1px}
+.ox-o div{padding:20px 24px 22px;min-width:0}
+.ox-o small{display:block;font-size:14px;line-height:1.4;color:#A9B3AE}.ox-o small:first-child{display:flex;align-items:center;gap:8px;margin-bottom:8px}.ox-o small svg{width:18px;height:18px}
+.ox-o b{display:block;margin-bottom:3px;font-size:22px;font-weight:500;letter-spacing:-.015em;line-height:1.3;overflow-wrap:anywhere}.ox-o .cd{font-family:"Space Mono",ui-monospace,monospace;font-size:34px;font-weight:400;line-height:1.15;letter-spacing:.08em}
 .xc-back{display:block;width:calc(100% - 2.2em);min-height:44px;margin:.5em 1.1em .3em;border:0;border-radius:12px;background:rgba(43,227,155,.1);color:var(--brand-hi);font:inherit;font-size:.86em;font-weight:500;cursor:pointer}.xc-back[hidden]{display:none}.xc-back:hover{background:rgba(43,227,155,.17)}
 .xc-n.warn{color:#F7BE62}
-@media (max-width:760px){.prs{grid-template-columns:1fr;grid-template-rows:none}.pr.big{grid-row:auto;min-height:340px}.prs-h{flex-direction:column;align-items:flex-start}.ox[open]{grid-template-columns:1fr}.ox-w,.ox-o,.ox-w2{grid-template-columns:1fr}}
+@media (max-width:760px){.prs{grid-template-columns:1fr;grid-template-rows:none}.pr.big{grid-row:auto;min-height:340px}.prs-h{flex-direction:column;align-items:flex-start}.ox[open]{grid-template-columns:1fr}.ox-w{grid-template-columns:1fr}}
 @media (prefers-reduced-motion:reduce){.pr.big::before,.ox[open],.ox[open]::backdrop,.ox-m.in>*{animation:none}.pr{transition:none}}
 </style>
 </head>
@@ -1731,7 +1751,7 @@ document.querySelectorAll('.btn .roll,.tr-a .roll').forEach(r=>{const s=r.datase
     face('A');face('B');calc()}
   function close(){box.querySelectorAll('.xc-m.open').forEach(m=>{m.classList.remove('open');m.parentNode.querySelector('.xc-c').setAttribute('aria-expanded','false')})}
   ['A','B'].forEach(s=>{const r=row(s),b=r.querySelector('.xc-c'),m=r.querySelector('.xc-m');
-    b.addEventListener('click',e=>{e.stopPropagation();const o=m.classList.contains('open');close();if(!o){m.classList.toggle('up',innerHeight-r.getBoundingClientRect().bottom<270);m.classList.add('open');b.setAttribute('aria-expanded','true')}});
+    b.addEventListener('click',e=>{e.stopPropagation();const o=m.classList.contains('open');close();if(!o){m.classList.toggle('up',innerHeight-r.getBoundingClientRect().bottom<300);m.classList.add('open');b.setAttribute('aria-expanded','true')}});
     m.addEventListener('click',e=>{e.stopPropagation();const k=e.target.closest('[data-k]');if(k){set(s,k.dataset.k);close();b.focus()}})});
   document.addEventListener('click',close);addEventListener('keydown',e=>{if(e.key==='Escape')close()});
   inA.addEventListener('input',()=>{inA.value=inA.value.replace(/[^\d.,\s\u00a0]/g,'');calc()});
@@ -1743,7 +1763,7 @@ document.querySelectorAll('.btn .roll,.tr-a .roll').forEach(r=>{const s=r.datase
   // for the exchange window
   const quote=(a,b,n)=>{const g=n*P[a]/P[b],fee=g*FEE;return{a,b,n,give:fmt(n,a),get:fmt(g-fee,b),fee:fmt(fee,b)+' '+up(b),rate:rateText(a,b)}},MIN=100,NAME={uah:'Гривня',usd:'Долар',eur:'Євро'};
   const BNB=(document.querySelector('.facts .nm:nth-child(3) .ic')||{}).outerHTML||'';
-  window.obmCalc={quote,snap:()=>quote(st.A,st.B,num()),fiat:k=>!!FIAT[k],title:k=>NAME[k]||up(k),icon:k=>k==='bnb'?BNB:box.querySelector('[data-k='+k+'] .ic').outerHTML,
+  window.obmCalc={quote,pick(a,b){st.A=a;st.B=b;face('A');face('B');calc()},snap:()=>quote(st.A,st.B,num()),fiat:k=>!!FIAT[k],title:k=>NAME[k]||up(k),icon:k=>k==='bnb'?BNB:box.querySelector('[data-k='+k+'] .ic').outerHTML,
     ok(){close();if(num()*P[st.A]>=MIN*.985)return true;const n=$('xcNote'),m=MIN/P[st.A];n.classList.add('warn');n.textContent='Мінімальна сума обміну: '+(st.A==='usdt'?'100 USDT':'≈ '+fmt(m,st.A)+' '+up(st.A)+' (100 USDT)')+'.';inA.focus();return false}};
   async function load(){try{const u='https://data-api.binance.vision/api/v3/ticker/price?symbols='+encodeURIComponent('["BTCUSDT","ETHUSDT","SOLUSDT","TRXUSDT","USDCUSDT","EURUSDT"]');
       const [r,h]=await Promise.all([fetch(u),fetch('https://api.coinbase.com/v2/exchange-rates?currency=USDT')]);if(!r.ok||!h.ok)throw 0;const uah=+(await h.json()).data.rates.UAH;const d={};(await r.json()).forEach(x=>d[x.symbol]=+x.price);
@@ -1760,7 +1780,7 @@ document.querySelectorAll('.btn .roll,.tr-a .roll').forEach(r=>{const s=r.datase
   const X=window.obmCalc;if(!X||!window.HTMLDialogElement)return;
   const I=X.icon,esc=s=>String(s).replace(/[&<>"']/g,c=>'&#'+c.charCodeAt(0)+';'),sv=(p,w)=>'<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="'+(w||1.7)+'" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">'+p+'</svg>';
   const CK=sv('<path d="M5 12.5l4.5 4.5L19 7.5"/>',2.6),WR=sv('<path d="M12 4l9 16H3zM12 10v4.5M12 17.4v.1"/>'),CP=sv('<rect x="8.5" y="8.5" width="11" height="11" rx="3"/><path d="M15.5 5.5v-.2a1.8 1.8 0 0 0-1.8-1.8H6.3a2.8 2.8 0 0 0-2.8 2.8v7.4a1.8 1.8 0 0 0 1.8 1.8h.2"/>'),
-    CARD=sv('<rect x="3" y="5.5" width="18" height="13" rx="3"/><path d="M3 10h18M7 14.8h3"/>'),CASH=sv('<rect x="2.5" y="6.5" width="19" height="11" rx="2.5"/><circle cx="12" cy="12" r="2.6"/><path d="M6 12h.1M18 12h.1"/>');
+    CLK=sv('<circle cx="12" cy="12" r="8.5"/><path d="M12 7.2V12l3.2 2"/>'),PEN=sv('<path d="M4.5 19.5l.9-4L15.8 5.1a2.1 2.1 0 0 1 3 0l.1.1a2.1 2.1 0 0 1 0 3L8.5 18.6zM13.8 7.1l3.1 3.1"/>'),CHAT=sv('<path d="M12 4.5c4.7 0 8.5 3.1 8.5 7s-3.8 7-8.5 7c-1 0-2-.1-2.9-.4L4.8 19.6l1-3.4c-1.4-1.2-2.3-2.9-2.3-4.7 0-3.9 3.8-7 8.5-7zM8.5 11.5h.1M12 11.5h.1M15.5 11.5h.1"/>'),WAL=sv('<path d="M17.5 8V6.3a1.8 1.8 0 0 0-2.2-1.7L5.2 7A2.2 2.2 0 0 0 3.5 9.1V17a2.5 2.5 0 0 0 2.5 2.5h12a2.5 2.5 0 0 0 2.5-2.5v-6.5A2.5 2.5 0 0 0 18 8H5M16.5 13.8h.1"/>'),PIN=sv('<path d="M12 20.5s6.5-5.7 6.5-10.5a6.5 6.5 0 1 0-13 0c0 4.8 6.5 10.5 6.5 10.5z"/><circle cx="12" cy="10" r="2.3"/>'),DOC=sv('<path d="M6 3.8h12v16.4l-2.4-1.5-2.4 1.5-2.4-1.5-2.4 1.5L6 18.7zM9 8.5h6M9 12.3h6"/>'),CARD=sv('<rect x="3" y="5.5" width="18" height="13" rx="3"/><path d="M3 10h18M7 14.8h3"/>'),CASH=sv('<rect x="2.5" y="6.5" width="19" height="11" rx="2.5"/><circle cx="12" cy="12" r="2.6"/><path d="M6 12h.1M18 12h.1"/>');
   const N={tron:['TRC-20','trx','≈ 2 хв',19],eth:['ERC-20','eth','≈ 4 хв',12],bsc:['BEP-20','bnb','≈ 1 хв',15],btc:['Bitcoin','btc','10–30 хв',2],sol:['Solana','sol','≈ 1 хв',32]};
   const NET={usdt:['tron','eth','bsc'],usdc:['eth','sol','bsc'],btc:['btc'],eth:['eth'],sol:['sol'],trx:['tron']};
   const PAYTO={tron:'TDemo0kQxWm4RrYb9NcVfHs2LpZt8GjKuE',eth:'0xDemo7a41c09E5b2F83d6A17c4e90B35f8D2a6C1',bsc:'0xDemo2c8F61b7D094e3A5f12C6b8E70d9A41b3F5',btc:'bc1qdemo7x0k4m9w2r5t8y3u6p0a7s4d9f2gob',sol:'Demo0vRw5Ytq8NzKc3HbXp7LmGf2JsUe9DaTk4VoWl0',card:'0000 1111 2222 3334'};
@@ -1776,7 +1796,7 @@ document.querySelectorAll('.btn .roll,.tr-a .roll').forEach(r=>{const s=r.datase
   let o=null,run=0,tick=0,help=false;
   const fa=()=>X.fiat(o.a),fb=()=>X.fiat(o.b),cashIn=()=>fa()&&o.pay==='cash',cardIn=()=>fa()&&o.pay==='card',cashOut=()=>fb()&&o.out==='cash',cardOut=()=>fb()&&o.out==='card';
   const back=document.createElement('button');back.type='button';back.className='xc-back';back.hidden=true;document.getElementById('xc').appendChild(back);back.addEventListener('click',()=>show(o.step));
-  function open(){const old=o||{},s=X.snap();o=Object.assign(s,{step:0,sn:(NET[s.a]||[])[0],rn:(NET[s.b]||[])[0],pay:'card',out:'card',city:old.city||CITY[0],addr:'',card:'',from:'',tel:old.tel||'',id:String(10000+Math.floor(Math.random()*89999)),code:String(1000+Math.floor(Math.random()*8999)),end:0});show(0)}
+  function open(){const old=o||{},s=X.snap();o=Object.assign(s,{step:0,sn:(NET[s.a]||[])[0],rn:(NET[s.b]||[])[0],pay:'card',out:X.fiat(s.b)?'card':'crypto',city:old.city||CITY[0],addr:'',card:'',from:'',tel:old.tel||'',id:String(10000+Math.floor(Math.random()*89999)),code:String(1000+Math.floor(Math.random()*8999)),end:0});show(0)}
   function show(n){back.hidden=true;if(!d.open)d.showModal();if(window.grvLenis)grvLenis.stop();clearInterval(tick);tick=setInterval(clock,1000);go(n,true)}
   // an order that is already created can be reopened from the calculator
   d.addEventListener('close',()=>{if(d.open)return;run++;clearInterval(tick);back.hidden=!(o.step===1||o.step===2);back.textContent='Повернутися до заявки № '+o.id;const L=window.grvLenis;if(L)L.start();if(help){help=false;const t=document.getElementById('community');if(L)L.scrollTo(t,{offset:-70});else t.scrollIntoView()}});
@@ -1790,44 +1810,66 @@ document.querySelectorAll('.btn .roll,.tr-a .roll').forEach(r=>{const s=r.datase
     S.innerHTML=line(o.a,'Віддаєш',o.give)+sv('<path d="M12 4v16M6 14l6 6 6-6"/>').replace('<svg','<svg class="ox-v"')+line(o.b,'Отримуєш',o.get)
     +'<dl>'+r('Курс',o.rate)+r('Комісія 1%',o.fee)+'</dl><dl>'+r('Заявка',o.step?'№ '+o.id:'')+r('Надсилаєш',cashIn()?'Готівкою, '+o.city:cardIn()?'З картки'+(o.from.length===4?' •• '+o.from:''):netName(o.a,o.sn))
     +r('Куди',cashOut()?'Готівкою, '+o.city:cardOut()?'На картку'+(luhn(o.card)?' •• '+o.card.slice(-4):''):netName(o.b,o.rn)+(RX[o.rn].test(o.addr)?', '+cut(o.addr):''))+r('Контакт',o.tel)+'</dl>'
-    +(o.step===1?'<div class="tm"><span>Курс діє ще</span><b data-t></b></div>':'')+(o.step===0?'<button type="button" class="ox-l" data-do="new">Змінити суму</button>':'');clock()}
+    +(o.step===1?'<div class="tm">'+CLK+'<span>Курс діє ще</span><b data-t></b></div>':'')+(o.step===0?'<button type="button" class="ox-l" data-do="new">'+PEN+'Змінити суму</button>':'');clock()}
   function paint(html,anim){M.classList.toggle('in',!!anim);M.innerHTML=html;aside();if(window.grvSquircle)grvSquircle()}
   function go(n,keepTime){run++;o.step=n;if(n===1&&!(keepTime&&o.end>Date.now()))o.end=Date.now()+hold()*6e4;
-    Pn.innerHTML=['Деталі','Оплата','Перевірка','Готово'].map((t,i)=>'<li class="'+(i<n?'ok':i===n?'now':'')+'"><button type="button" data-g="'+i+'"'+(i===n?' aria-current="step"':'')+'>'+t+'</button></li>').join('');
+    Pn.style.setProperty('--st',n+1);Pn.innerHTML=['Деталі','Оплата','Перевірка','Готово'].map((t,i)=>'<li class="'+(i<n?'ok':i===n?'now':'')+'"><button type="button" data-g="'+i+'"'+(i===n?' aria-current="step"':'')+'>'+t+'</button></li>').join('');
     paint([details,send,check,done][n](),true);if(n===2)play();d.scrollTop=0}
   const chips=(name,arr,cur)=>'<div class="ox-c">'+arr.map(x=>'<button type="button" class="'+(x[2]?'':'tx')+'" data-n="'+name+'" data-v="'+x[0]+'" aria-pressed="'+(x[0]===cur)+'">'+(x[2]||'')+x[1]+'</button>').join('')+'</div>';
   const nets=(k,name,cur)=>chips(name,NET[k].map(n=>[n,netName(k,n),I(N[n][1])]),cur),fs=(t,h)=>'<fieldset class="ox-f"><legend>'+t+'</legend>'+h+'</fieldset>';
-  const way=(name,cur,a,b)=>'<div class="ox-w2">'+[['card',CARD,a,'Visa або Mastercard'],['cash',CASH,b,'У точці обміну']].map(x=>'<button type="button" data-n="'+name+'" data-v="'+x[0]+'" aria-pressed="'+(x[0]===cur)+'">'+x[1]+'<span><b>'+x[2]+'</b><small>'+x[3]+'</small></span></button>').join('')+'</div>';
+  const way=(name,cur,arr)=>'<div class="ox-w2">'+arr.map(x=>'<button type="button" data-n="'+name+'" data-v="'+x[0]+'" aria-pressed="'+(x[0]===cur)+'">'+x[1]+x[2]+'</button>').join('')+'</div>';
+  const COINS=['usdt','btc','eth','usdc','sol','trx'],cur=(arr)=>chips('b',arr.map(k=>[k,up(k),I(k)]),o.b);
+  // the way to receive decides the currency: a card or cash means money, a wallet means a coin
+  function setB(k){Object.assign(o,X.quote(o.a,k,o.n));o.rn=(NET[k]||[])[0];if(o.rn&&!RX[o.rn].test(o.addr))o.addr='';X.pick(o.a,k)}
+  function setOut(v){if(v==='crypto'&&fb()){o.lf=o.b;setB(o.lc||(o.a==='usdt'?'btc':'usdt'))}else if(v!=='crypto'&&!fb()){o.lc=o.b;setB(o.lf||'uah')}}
   const field=(id,label,v,ph,err,extra,attr)=>'<div class="ox-f"><label for="'+id+'">'+label+'</label><div class="ox-in"><input id="'+id+'" autocomplete="off" spellcheck="false" '+(attr||'')+' value="'+esc(v)+'" placeholder="'+ph+'" aria-describedby="'+id+'E">'+(extra||'')+'</div><p class="ox-e" id="'+id+'E">'+err+'</p></div>';
   function details(){let h='';
-    if(!fa())h+=fs('З якої мережі надсилаєш '+up(o.a),nets(o.a,'sn',o.sn));
-    else{h+=fs('Як віддаєш гроші',way('pay',o.pay,'З картки','Готівкою'));
+    if(!fa())h+=NET[o.a].length<2?'':fs('З якої мережі надсилаєш '+up(o.a),nets(o.a,'sn',o.sn));
+    else{h+=fs('Як віддаєш гроші',way('pay',o.pay,[['card',CARD,'З картки'],['cash',CASH,'Готівкою']]));
       h+=o.pay==='cash'?fs('Місто',chips('city',CITY.map(c=>[c,c]),o.city)):field('oxF','Останні 4 цифри твоєї картки',o.from,'0000','Введи 4 цифри картки, з якої платитимеш.','','inputmode="numeric" maxlength="4"')}
-    if(!fb())h+=fs('У якій мережі отримати '+up(o.b),nets(o.b,'rn',o.rn))+field('oxA','Адреса твого гаманця, '+HINT[o.rn],o.addr,'Встав адресу','Адреса не схожа на '+netName(o.b,o.rn)+'. Перевір мережу або скопіюй її ще раз.','<button type="button" data-do="paste">Вставити</button>');
-    else{h+=fs('Як отримати гроші',way('out',o.out,'На картку','Готівкою'));
-      h+=o.out==='cash'?fs('Місто',chips('city',CITY.map(c=>[c,c]),o.city)):field('oxK','Номер картки',o.card,'0000 0000 0000 0000','Перевір номер: у ньому має бути 16 цифр без помилок.','<span data-br>'+brand(o.card)+'</span>','inputmode="numeric" maxlength="19"')}
+    if(!fa())h+=fs('Як отримати',way('out',o.out,[['card',CARD,'На картку'],['cash',CASH,'Готівкою'],['crypto',WAL,'На гаманець']]))+fs(fb()?'Валюта':'Монета',cur(fb()?['uah','usd','eur']:COINS.filter(k=>k!==o.a)));
+    if(!fb())h+=(NET[o.b].length<2?'':fs('У якій мережі отримати '+up(o.b),nets(o.b,'rn',o.rn)))+field('oxA','Адреса твого гаманця, '+HINT[o.rn],o.addr,'Встав адресу','Адреса не схожа на '+netName(o.b,o.rn)+'. Перевір мережу або скопіюй її ще раз.','<button type="button" data-do="paste">Вставити</button>');
+    else h+=o.out==='cash'?fs('Місто',chips('city',CITY.map(c=>[c,c]),o.city)):field('oxK','Номер картки',o.card,'0000 0000 0000 0000','Перевір номер: у ньому має бути 16 цифр без помилок.','<span data-br>'+brand(o.card)+'</span>','inputmode="numeric" maxlength="19"');
     return h+field('oxC','Telegram або телефон, щоб надіслати статус',o.tel,'@нікнейм або +380','Залиш контакт, інакше ми не зможемо написати про заявку.')+'<div class="ox-a"><button type="button" class="ox-go cta" data-do="next">Створити заявку</button><small>Створюючи заявку, ти погоджуєшся з правилами обміну.</small></div>'}
-  // pattern only: it does not encode anything
-  function qr(k){let s=7,r='';const n=29,f=(x,y)=>(x<8&&y<8)||(x>20&&y<8)||(x<8&&y>20);for(let y=0;y<n;y++)for(let x=0;x<n;x++){s=(s*16807)%2147483647;if(!f(x,y)&&s%100<47)r+='M'+x+' '+y+'h1v1h-1z'}
-    const e=(x,y)=>'<path fill="#0F0F0F" fill-rule="evenodd" d="M'+x+' '+y+'h7v7h-7zm1 1v5h5v-5zm1 1h3v3h-3z"/>';return '<div class="ox-q"><svg viewBox="0 0 29 29" shape-rendering="crispEdges" aria-hidden="true"><path fill="#0F0F0F" d="'+r+'"/>'+e(0,0)+e(22,0)+e(0,22)+'</svg>'+I(k)+'</div>'}
-  const cp=(t,v,copy,mono)=>'<div><span><small>'+t+'</small><b class="'+(mono?'mo':'')+'">'+esc(v)+'</b></span><button type="button" data-cp="'+esc(copy)+'" aria-label="Скопіювати: '+t.toLowerCase()+'">'+CP+'</button></div>';
+  // a real QR code: version 4, level Q, byte mode (up to 46 characters), so the middle can hold the coin's icon
+  function qrBits(t){const n=33,D=[],put=(v,l)=>{for(let i=l-1;i>=0;i--)D.push(v>>i&1)};put(4,4);put(t.length,8);[...t].forEach(c=>put(c.charCodeAt(0),8));put(0,Math.min(4,384-D.length));while(D.length%8)D.push(0);for(let p=0;D.length<384;p++)put(p%2?17:236,8);
+    const W=[];for(let i=0;i<384;i+=8)W.push(parseInt(D.slice(i,i+8).join(''),2));
+    const E=[],L=[];for(let i=0,x=1;i<255;i++){E[i]=x;L[x]=i;x<<=1;if(x>255)x^=285}const mul=(a,b)=>a&&b?E[(L[a]+L[b])%255]:0;
+    let g=[1];for(let i=0;i<26;i++){const r=[...g,0];g.forEach((c,j)=>r[j+1]^=mul(c,E[i]));g=r}
+    const B=[W.slice(0,24),W.slice(24)],C=B.map(b=>{const r=[...b,...Array(26).fill(0)];for(let i=0;i<24;i++){const f=r[i];if(f)g.forEach((c,j)=>r[i+j]^=mul(c,f))}return r.slice(24)}),S=[];
+    for(let i=0;i<24;i++)S.push(B[0][i],B[1][i]);for(let i=0;i<26;i++)S.push(C[0][i],C[1][i]);
+    const M=Array.from({length:n},()=>Array(n).fill(0)),R=Array.from({length:n},()=>Array(n).fill(false)),set=(x,y,v)=>{if(x>=0&&y>=0&&x<n&&y<n){M[y][x]=v?1:0;R[y][x]=true}};
+    [[3,3],[29,3],[3,29]].forEach(([a,b])=>{for(let y=-4;y<5;y++)for(let x=-4;x<5;x++){const d=Math.max(Math.abs(x),Math.abs(y));set(a+x,b+y,d!==2&&d!==4)}});
+    for(let y=-2;y<3;y++)for(let x=-2;x<3;x++)set(26+x,26+y,Math.max(Math.abs(x),Math.abs(y))!==1);
+    for(let i=8;i<25;i++){set(i,6,i%2===0);set(6,i,i%2===0)}
+    let f=24,r=f;for(let i=0;i<10;i++)r=r<<1^(r>>9)*1335;f=(f<<10|r)^21522;const F=i=>f>>i&1; // level Q, mask 0
+    for(let i=0;i<6;i++)set(8,i,F(i));set(8,7,F(6));set(8,8,F(7));set(7,8,F(8));for(let i=9;i<15;i++)set(14-i,8,F(i));for(let i=0;i<8;i++)set(n-1-i,8,F(i));for(let i=8;i<15;i++)set(8,n-15+i,F(i));set(8,n-8,1);
+    let k=0;for(let c=n-1;c>0;c-=2){if(c===6)c=5;for(let v=0;v<n;v++)for(let j=0;j<2;j++){const x=c-j,y=((c+1)&2)===0?n-1-v:v;if(!R[y][x]){const b=k<800?S[k>>3]>>(7-(k&7))&1:0;k++;M[y][x]=b^((x+y)%2===0?1:0)}}}
+    return M}
+  function qrSvg(t){const M=qrBits(t),n=33,eye=(x,y)=>(x<7&&y<7)||(x>25&&y<7)||(x<7&&y>25),hole=(x,y)=>x>11&&x<21&&y>11&&y<21,on=(x,y)=>x<n&&M[y][x]&&!eye(x,y)&&!hole(x,y);let r='';
+    for(let y=0;y<n;y++)for(let x=0;x<n;x++)if(on(x,y)){let w=1;while(on(x+w,y))w++;r+='<rect x="'+x+'" y="'+(y+.04)+'" width="'+w+'" height=".92" rx=".46"/>';x+=w}
+    const e=(x,y)=>'<rect x="'+(x+.5)+'" y="'+(y+.5)+'" width="6" height="6" rx="1.9" fill="none" stroke="#0F0F0F"/><rect x="'+(x+2)+'" y="'+(y+2)+'" width="3" height="3" rx="1"/>';
+    return '<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 33 33" fill="#0F0F0F" aria-hidden="true">'+r+e(0,0)+e(26,0)+e(0,26)+'</svg>'}
+  const qr=(k,t)=>'<div class="ox-q" role="img" aria-label="QR-код з адресою">'+qrSvg(t)+I(k)+'</div>';
+  const cp=(t,v,copy,c)=>'<button type="button" data-cp="'+esc(copy)+'" aria-label="Скопіювати: '+t.toLowerCase()+'"><small>'+t+'</small><b class="'+(c||'')+'"><span>'+esc(v)+'</span>'+CP+'</b></button>';
+  const warn=(t,p)=>'<p class="ox-k"><i>'+WR+'</i><span><b>'+t+'</b>'+p+'</span></p>',sup=()=>'<button type="button" class="ox-l" data-do="help">'+CHAT+'Написати в підтримку</button>';
   const raw=()=>String(o.give).replace(/\s/g,'').replace(',','.');
-  function send(){const fresh=o.fresh?'<p class="ox-k">'+WR+'<span>Час вийшов, тому ми оновили курс. Перевір нову суму справа.</span></p>':'';o.fresh=false;const btn=t=>'<div class="ox-a"><button type="button" class="ox-go cta" data-do="paid">'+t+'</button><button type="button" class="ox-l" data-do="back">Змінити деталі</button></div>';
-    if(cashIn())return '<h3>Привези '+esc(o.give)+' '+up(o.a)+'</h3><p class="ld">Покажи код у точці, і касир одразу знайде твою заявку.</p>'+fresh+'<div class="ox-o"><div><small>Код заявки</small><b class="cd">'+o.code+'</b></div><div><small>Точка</small><b>'+esc(o.city)+'</b><small>Адресу надішлемо на '+esc(o.tel||'твій контакт')+'</small></div></div><p class="ox-k">'+WR+'<span>Курс тримаємо 60 хвилин. Якщо запізнишся, покажемо новий, і ти вирішиш, чи міняти.</span></p>'+btn('Готівку передано');
-    if(cardIn())return '<h3>Перекажи '+esc(o.give)+' '+up(o.a)+'</h3><p class="ld">Одним переказом і рівно цю суму.</p>'+fresh+'<div class="ox-cp" style="margin-bottom:14px">'+cp('Номер картки',PAYTO.card,PAYTO.card.replace(/\s/g,''),true)+cp('Сума',o.give+' '+up(o.a),raw())+cp('Номер заявки',o.id,o.id)+'</div><p class="ox-k">'+WR+'<span>Плати лише зі своєї картки'+(o.from.length===4?' •• '+esc(o.from):'')+'. Переказ з чужої доведеться повернути.</span></p>'+btn('Я оплатив');
-    const nn=netName(o.a,o.sn);return '<h3>Надішли '+esc(o.give)+' '+up(o.a)+'</h3><p class="ld">Скануй код у гаманці або скопіюй адресу.</p>'+fresh+'<div class="ox-w">'+qr(o.a)+'<div class="ox-cp"><div><span><small>Мережа</small><b class="nt">'+I(N[o.sn][1])+nn+'</b></span><small style="padding-right:8px">'+N[o.sn][2]+'</small></div>'+cp('Адреса '+nn,PAYTO[o.sn],PAYTO[o.sn],true)+cp('Сума',o.give+' '+up(o.a),raw())+'</div></div><p class="ox-k">'+WR+'<span>Надсилай лише '+up(o.a)+' і лише через '+nn+'. Інакше монети можуть загубитися.</span></p>'+btn('Я надіслав')}
+  function send(){const fresh=o.fresh?warn('Ми оновили курс','Час вийшов, тому перевір нову суму справа.'):'';o.fresh=false;const btn=t=>'<div class="ox-a"><button type="button" class="ox-go cta" data-do="paid">'+t+'</button><button type="button" class="ox-l" data-do="back">'+PEN+'Змінити деталі</button></div>';
+    if(cashIn())return '<h3>Привези '+esc(o.give)+' '+up(o.a)+'</h3><p class="ld">Покажи код у точці, і касир одразу знайде твою заявку.</p>'+fresh+'<div class="ox-o"><div><small>'+DOC+'Код заявки</small><b class="cd">'+o.code+'</b></div><div><small>'+PIN+'Точка</small><b>'+esc(o.city)+'</b><small>Адресу надішлемо на '+esc(o.tel||'твій контакт')+'</small></div></div>'+warn('Курс тримаємо 60 хвилин','Якщо запізнишся, покажемо новий, і ти вирішиш, чи міняти.')+btn('Готівку передано');
+    if(cardIn())return '<h3>Перекажи '+esc(o.give)+' '+up(o.a)+'</h3><p class="ld">Одним переказом і рівно цю суму.</p>'+fresh+'<div class="ox-cp" style="margin-bottom:10px">'+cp('Номер картки',PAYTO.card,PAYTO.card.replace(/\s/g,''),'mo big')+cp('Сума',o.give+' '+up(o.a),raw())+cp('Номер заявки',o.id,o.id)+'</div>'+warn('Плати лише зі своєї картки'+(o.from.length===4?' •• '+esc(o.from):''),'Переказ з чужої доведеться повернути.')+btn('Я оплатив');
+    const nn=netName(o.a,o.sn);return '<h3>Надішли '+esc(o.give)+' '+up(o.a)+'</h3><p class="ld">Скануй код у гаманці або скопіюй адресу.</p>'+fresh+'<div class="ox-w">'+qr(o.a,PAYTO[o.sn])+'<div class="ox-cp"><div><small>Мережа</small><b class="nt">'+I(N[o.sn][1])+nn+'<em>'+CLK+N[o.sn][2]+'</em></b></div>'+cp('Адреса '+nn,PAYTO[o.sn],PAYTO[o.sn],'mo')+cp('Сума',o.give+' '+up(o.a),raw())+'</div></div>'+warn('Лише '+up(o.a)+' і лише через '+nn,'Інша монета або мережа, і гроші можуть загубитися.')+btn('Я надіслав')}
   const flow=()=>[cashIn()?['Приймаємо готівку','Касир перераховує суму']:cardIn()?['Чекаємо на переказ','Банк підтверджує оплату']:['Чекаємо на монети','Мережа '+netName(o.a,o.sn)+' підтверджує переказ',N[o.sn][3]],
     fa()?['Перевіряємо адресу','Чи можна безпечно надіслати '+up(o.b)]:['Перевіряємо монети','Чи не повʼязані вони зі злочинами'],
     cashOut()?['Готуємо готівку','Точка: '+esc(o.city)]:cardOut()?['Переказуємо на картку',luhn(o.card)?'•• '+o.card.slice(-4):'За номером із заявки']:['Надсилаємо '+up(o.b),'Мережа '+netName(o.b,o.rn)]];
-  function check(){return '<h3>Обмін триває</h3><p class="ld">Вікно можна закрити: статус надішлемо на '+esc(o.tel||'твій контакт')+'.</p><ol class="ox-t" aria-live="polite">'+flow().map(f=>'<li><i>'+CK+'</i><span><b>'+f[0]+'</b><small>'+f[1]+'</small></span><em></em></li>').join('')+'</ol><div class="ox-a"><button type="button" class="ox-l" data-do="help">Написати в підтримку</button></div>'}
-  async function play(){const id=run,wait=ms=>new Promise(r=>setTimeout(r,ms)),L=[...M.querySelectorAll('.ox-t li')],F=flow();
-    for(let i=0;i<L.length;i++){L[i].className='now';const em=L[i].querySelector('em'),n=F[i][2];
+  function check(){return '<h3>Обмін триває</h3><p class="ld">Вікно можна закрити: статус надішлемо на '+esc(o.tel||'твій контакт')+'.</p><div class="ox-fl"><span>'+I(o.a)+esc(o.give)+' '+up(o.a)+'</span><u></u><span>'+I(o.b)+esc(o.get)+' '+up(o.b)+'</span></div><ol class="ox-t" aria-live="polite">'+flow().map(f=>'<li><i>'+CK+'</i><span><b>'+f[0]+'</b><small>'+f[1]+'</small></span><em></em></li>').join('')+'</ol><div class="ox-a">'+sup()+'</div>'}
+  async function play(){const id=run,wait=ms=>new Promise(r=>setTimeout(r,ms)),L=[...M.querySelectorAll('.ox-t li')],F=flow(),bar=v=>q('.ox-fl u').style.setProperty('--pr',v+'%');
+    for(let i=0;i<L.length;i++){L[i].className='now';bar([14,48,80][i]);const em=L[i].querySelector('em'),n=F[i][2];
       if(n){for(let k=0;k<=8;k++){em.textContent=Math.round(n*k/8)+' / '+n;await wait(260);if(id!==run)return}}else{await wait(1700);if(id!==run)return}
       L[i].className='ok';if(!n)em.textContent='готово'}
-    await wait(800);if(id===run)go(3)}
-  function done(){const sum=esc(o.get)+' '+up(o.b),b=(t,v,s,c)=>'<div><small>'+t+'</small><b class="'+(c||'')+'">'+esc(v)+'</b>'+(s?'<small>'+s+'</small>':'')+'</div>';
-    const T=cashOut()?['Готівка чекає на тебе','Назви код у точці й забери '+sum+'.',b('Код видачі',o.code,'','cd')+b('Точка',o.city,'Адресу надішлемо на '+esc(o.tel||'твій контакт'))]:cardOut()?[sum+' на картку надіслано','Коли саме гроші зʼявляться, залежить від твого банку.',b('Картка',luhn(o.card)?'•••• '+o.card.slice(-4):'З твоєї заявки',brand(o.card))+b('Заявка','№ '+o.id,'Чек надішлемо на '+esc(o.tel||'твій контакт'))]:[sum+' надіслано','Монети вже в дорозі до твого гаманця.',b('Гаманець',o.addr?cut(o.addr):'З твоєї заявки',netName(o.b,o.rn))+b('Заявка','№ '+o.id,'Посилання на переказ надішлемо на '+esc(o.tel||'твій контакт'))];
-    return '<div class="ox-g">'+CK+'</div><h3>'+T[0]+'</h3><p class="ld">'+T[1]+'</p><div class="ox-o">'+T[2]+'</div><div class="ox-a"><button type="button" class="ox-go cta" data-do="new">Новий обмін</button><button type="button" class="ox-l" data-do="help">Написати в підтримку</button></div>'}
+    bar(100);await wait(1100);if(id===run)go(3)}
+  function done(){const to=esc(o.tel||'твій контакт'),b=(i,t,v,s,c)=>'<div><small>'+i+t+'</small><b class="'+(c||'')+'">'+esc(v)+'</b><small>'+s+'</small></div>';
+    const T=cashOut()?['Готівка чекає на тебе',b(DOC,'Код видачі',o.code,'Назви його касиру','cd')+b(PIN,'Точка',o.city,'Адресу надішлемо на '+to)]:cardOut()?['Надіслано на картку',b(CARD,'Картка',luhn(o.card)?'•••• '+o.card.slice(-4):'З твоєї заявки',(brand(o.card)?brand(o.card)+'. ':'')+'Час зарахування залежить від банку')+b(DOC,'Заявка','№ '+o.id,'Чек надішлемо на '+to)]:['Надіслано на гаманець',b(WAL,'Гаманець',o.addr?cut(o.addr):'З твоєї заявки','Мережа '+netName(o.b,o.rn))+b(DOC,'Заявка','№ '+o.id,'Посилання на переказ надішлемо на '+to)];
+    return '<div class="ox-g"><span>'+I(o.b)+'<i>'+CK+'</i></span><span><h3>'+T[0]+'</h3><b>'+esc(o.get)+' '+up(o.b)+'</b></span></div><div class="ox-o">'+T[1]+'</div><div class="ox-a"><button type="button" class="ox-go cta" data-do="new">Новий обмін</button>'+sup()+'</div>'}
   const q=s=>M.querySelector(s),keep=()=>{[['#oxA','addr'],['#oxC','tel'],['#oxK','card'],['#oxF','from']].forEach(([s,k])=>{const e=q(s);if(e)o[k]=e.value.trim()})};
   M.addEventListener('input',e=>{const t=e.target,f=t.closest('.ox-f');if(f){f.classList.remove('bad');t.removeAttribute('aria-invalid')}
     if(t.id==='oxK'){const end=t.selectionStart===t.value.length;t.value=t.value.replace(/\D/g,'').slice(0,16).replace(/(\d{4})(?=\d)/g,'$1 ');if(end)t.setSelectionRange(t.value.length,t.value.length);q('[data-br]').textContent=brand(t.value)}
@@ -1836,11 +1878,11 @@ document.querySelectorAll('.btn .roll,.tr-a .roll').forEach(r=>{const s=r.datase
   function next(){keep();const T=[['#oxF',o.from.length===4],['#oxA',o.rn&&RX[o.rn].test(o.addr)],['#oxK',luhn(o.card)],['#oxC',/^@?[A-Za-z]\w{3,}$/.test(o.tel)||/^\+?[\d\s()-]{9,}$/.test(o.tel)]];let first=null;
     T.forEach(([s,ok])=>{const e=q(s);if(!e)return;e.closest('.ox-f').classList.toggle('bad',!ok);e.setAttribute('aria-invalid',!ok);if(!ok&&!first)first=e});if(first)first.focus();else go(1)}
   async function copy(b){const v=b.dataset.cp;try{await navigator.clipboard.writeText(v)}catch(e){const t=document.createElement('textarea');t.value=v;d.appendChild(t);t.select();document.execCommand('copy');t.remove()}
-    const l=b.getAttribute('aria-label');b.classList.add('done');b.innerHTML=CK;b.setAttribute('aria-label','Скопійовано');setTimeout(()=>{b.classList.remove('done');b.innerHTML=CP;b.setAttribute('aria-label',l)},1600)}
+    clearTimeout(b._t);const l=b._l||(b._l=b.getAttribute('aria-label')),ic=h=>{b.querySelector('b>svg').outerHTML=h};b.classList.add('done');ic(CK);b.setAttribute('aria-label','Скопійовано');b._t=setTimeout(()=>{b.classList.remove('done');ic(CP);b.setAttribute('aria-label',l)},1800)}
   d.addEventListener('click',async e=>{const b=e.target.closest('button');if(!b)return;
     if(b.dataset.cp){copy(b);return}
     if(b.dataset.g){keep();go(+b.dataset.g,true);return}
-    if(b.dataset.n){keep();const n=b.dataset.n,v=b.dataset.v;o[n]=v;if(n==='pay')o.end=0;paint(details());const f=M.querySelector('[data-n="'+n+'"][data-v="'+v+'"]');if(f)f.focus();return}
+    if(b.dataset.n){keep();const n=b.dataset.n,v=b.dataset.v;if(n==='b')setB(v);else{if(n==='out')setOut(v);o[n]=v}if(n==='pay')o.end=0;paint(details());const f=M.querySelector('[data-n="'+n+'"][data-v="'+v+'"]');if(f)f.focus();return}
     switch(b.dataset.do){case 'next':next();break;case 'back':go(0);break;case 'paid':go(2);break;case 'help':help=true;d.close();break;
       case 'new':o.step=0;d.close();document.getElementById('xcA').focus({preventScroll:true});break;
       case 'paste':try{const t=(await navigator.clipboard.readText()).trim(),i=q('#oxA');if(i&&t){i.value=t.slice(0,100);i.dispatchEvent(new Event('input',{bubbles:true}))}}catch(x){const i=q('#oxA');if(i)i.focus()}}});
